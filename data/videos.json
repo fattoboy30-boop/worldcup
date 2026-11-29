@@ -1,11 +1,95 @@
 {
-  "lastUpdated": "2026-11-28T18:04:57.244Z",
+  "lastUpdated": "2026-11-29T00:16:32.459Z",
   "featured": {
-    "match": "fwxfkAmtAGk",
-    "highlight": "fwxfkAmtAGk",
-    "interview": "bLev9-2NSEo"
+    "match": "echrCvkwM8s",
+    "highlight": "echrCvkwM8s",
+    "interview": "mN1rdtSUa78"
   },
   "videos": [
+    {
+      "title": "Uzbekistan vs Papua New Guinea Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "videoId": "echrCvkwM8s",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-28",
+      "category": "Highlights",
+      "team": [
+        "Brazil"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/echrCvkwM8s/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Hosts Keep Hopes Alive | USA v Bosnia and Herzegovina | 2026 World Cup EXTENDED HIGHLIGHTS",
+      "videoId": "BsdJ1v1-OCg",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-28",
+      "category": "Highlights",
+      "team": [
+        "USA",
+        "Bosnia"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/BsdJ1v1-OCg/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Ghana vs Ecuador Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "videoId": "sOcv_ytbv_A",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-28",
+      "category": "Highlights",
+      "team": [
+        "Brazil",
+        "Ecuador",
+        "Ghana"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/sOcv_ytbv_A/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Kane Keeps England Alive | Congo DR Bow Out | 2026 World Cup EXTENDED HIGHLIGHTS",
+      "videoId": "t_Zb5-b4cOM",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-28",
+      "category": "Highlights",
+      "team": [
+        "England"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/t_Zb5-b4cOM/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Chinese Taipei vs South Africa Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "videoId": "hJKkoZFxg_4",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-28",
+      "category": "Highlights",
+      "team": [
+        "Brazil",
+        "South Africa"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/hJKkoZFxg_4/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "10-Minute Match | Round of 32 | France v Sweden | 2026 World Cup",
       "videoId": "fwxfkAmtAGk",
@@ -70,6 +154,90 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/SuoyKarKYM0/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "'RIDICULOUS!' - Craig Burley on Mourinho's comments on Bellingham's VAR penalty in loss 😬 | ESPN FC",
+      "videoId": "GMpRWWv4YIA",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-11-28",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/GMpRWWv4YIA/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Chelsea LOW in confidence? Fallout from loss to Nottingham Forest | ESPN FC",
+      "videoId": "w85ZMW1O0jo",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-11-28",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/w85ZMW1O0jo/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Man United's players are ‘NOT GOOD ENOUGH’ 😳 Reaction to 4-0 loss vs. Brentford | ESPN FC",
+      "videoId": "mN1rdtSUa78",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-11-28",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/mN1rdtSUa78/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "‘A REALITY CHECK!’ 👀 Reaction to Real Madrid’s 2-1 loss to Alaves + Bellingham’s red card | ESPN FC",
+      "videoId": "GY0DBDEcGWc",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-11-28",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/GY0DBDEcGWc/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "BELLINGHAM RED CARD 😳 Real Madrid vs. Alaves | LALIGA Highlights | ESPN FC",
+      "videoId": "lBdtrvAr_KE",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-11-28",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/lBdtrvAr_KE/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "A FLYING START! 🚀 Elche vs. Atletico Madrid | LALIGA Highlights | ESPN FC",
+      "videoId": "UPe82zLmDYQ",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-11-28",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/UPe82zLmDYQ/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
@@ -267,72 +435,6 @@
       "fixtureTeams": null
     },
     {
-      "title": "Colombia v Serbia | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "videoId": "B6GHJh1oQpY",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-27",
-      "category": "Highlights",
-      "team": [
-        "Colombia",
-        "Serbia"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/B6GHJh1oQpY/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Honduras v Japan | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "videoId": "pWnMglAr-Ds",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-27",
-      "category": "Highlights",
-      "team": [
-        "Japan"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/pWnMglAr-Ds/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Haaland Heads To Round Of 16 | Côte d'Ivoire v Norway | 2026 World Cup EXTENDED HIGHLIGHTS",
-      "videoId": "z6JD2dPTwJM",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-27",
-      "category": "Highlights",
-      "team": [
-        "Norway"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/z6JD2dPTwJM/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "10-Minute Match | Round of 32 | Netherlands v Morocco | 2026 World Cup",
-      "videoId": "MpFAdUx-6_Q",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-27",
-      "category": "Highlights",
-      "team": [
-        "Netherlands",
-        "Morocco"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/MpFAdUx-6_Q/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
       "title": "‘Everything about him is EXCEPTIONAL’ - Theo Walcott on Jude Bellingham’s play this season | ESPN FC",
       "videoId": "7F4FalNlIKA",
       "channel": "ESPN FC",
@@ -356,106 +458,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/oX1IrNXy1EA/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Arsenal vs. Man City preview 🍿 Is the Premier League title race already over? | ESPN FC",
-      "videoId": "vCAYmKdRAwU",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-27",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/vCAYmKdRAwU/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "‘He doesn’t know what he’s doing’ 😳 Reaction to Xabi Alonso’s tactics in Chelsea’s loss | ESPN FC",
-      "videoId": "bLev9-2NSEo",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-27",
-      "category": "Viral",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/bLev9-2NSEo/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Levante vs. Racing Santander | LALIGA Highlights | ESPN FC",
-      "videoId": "pBaPRCrEpgw",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-27",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/pBaPRCrEpgw/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Tajikistan v Senegal | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "videoId": "A1bKwah986Q",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-26",
-      "category": "Highlights",
-      "team": [
-        "Senegal"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/A1bKwah986Q/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "'It feels like I'm playing baseball with my dad' 😂❤️ (via @IShowSpeed/TT)",
-      "videoId": "2X7IS2GKkbc",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-26",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/2X7IS2GKkbc/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Will Man United be in a relegation fight? 🤔 + UCL refereeing performance vs. Sporting | ESPN FC",
-      "videoId": "IEo7wuo-1co",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-26",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/IEo7wuo-1co/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Was Chelsea's decline INEVITABLE? 😱 | ESPN FC Extra Time",
-      "videoId": "PfzNvr4TGlM",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-26",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/PfzNvr4TGlM/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
