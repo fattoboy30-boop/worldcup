@@ -1,11 +1,45 @@
 {
-  "lastUpdated": "2026-11-29T08:24:58.353Z",
+  "lastUpdated": "2026-11-29T17:29:37.967Z",
   "featured": {
-    "match": "NKsMbfxLF18",
-    "highlight": "NKsMbfxLF18",
+    "match": "YeCYqZicIqs",
+    "highlight": "YeCYqZicIqs",
     "interview": "T4NU4ILWIIo"
   },
   "videos": [
+    {
+      "title": "10-Minute Match | Salah Survives Shootout | Australia v Egypt | 2026 World Cup",
+      "videoId": "YeCYqZicIqs",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-29",
+      "category": "Highlights",
+      "team": [
+        "Australia",
+        "Egypt"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/YeCYqZicIqs/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Ecuador Secure Knockout Spot By Beating Germany | 2026 World Cup Match Highlights",
+      "videoId": "xB1aVksbDL4",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-29",
+      "category": "Highlights",
+      "team": [
+        "Germany",
+        "Ecuador"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/xB1aVksbDL4/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "4 Goals In 60 Seconds | Tunisia v Japan | World Cup 2026",
       "videoId": "NKsMbfxLF18",
@@ -36,6 +70,20 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/xWZ7EI1r0MU/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Valencia vs. Osasuna | LALIGA Highlights | ESPN FC",
+      "videoId": "uV-pfWL_ZeU",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-11-29",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/uV-pfWL_ZeU/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
@@ -389,20 +437,6 @@
       "fixtureTeams": null
     },
     {
-      "title": "Xabi Alonso in the HOT SEAT 😬 + Premier League parity & Jude Bellingham shines! 🤩 | ESPN FC",
-      "videoId": "AiNmNfeWKJI",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-28",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/AiNmNfeWKJI/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
       "title": "Venezuela v Mexico | HIGHLIGHTS | FIFA U-17 World Cup 2026",
       "videoId": "qlVGGiXrxG4",
       "channel": "FIFA",
@@ -430,38 +464,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/QiS1_GGqOUQ/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Montenegro v Chile | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "videoId": "lZuAMc_RiwQ",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-27",
-      "category": "Highlights",
-      "team": [
-        "Chile"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/lZuAMc_RiwQ/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Algeria v Dominican Republic | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "videoId": "JAc58y50MT0",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-27",
-      "category": "Highlights",
-      "team": [
-        "Algeria"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/JAc58y50MT0/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
