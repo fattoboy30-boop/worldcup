@@ -1,11 +1,158 @@
 {
-  "lastUpdated": "2026-11-30T07:06:10.983Z",
+  "lastUpdated": "2026-11-30T20:57:13.378Z",
   "featured": {
-    "match": "Rdm_xCQZYIU",
-    "highlight": "Rdm_xCQZYIU",
+    "match": "hlSIg-5i5aI",
+    "highlight": "hlSIg-5i5aI",
     "interview": "zjDh0Bc4UM0"
   },
   "videos": [
+    {
+      "title": "Spain v Uzbekistan | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "hlSIg-5i5aI",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-30",
+      "category": "Highlights",
+      "team": [
+        "Spain"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/hlSIg-5i5aI/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Chile v Morocco | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "B7WqglXu7uA",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-30",
+      "category": "Highlights",
+      "team": [
+        "Morocco",
+        "Chile"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/B7WqglXu7uA/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Mexico v Argentina | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "aUKZhamj0u4",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-30",
+      "category": "Highlights",
+      "team": [
+        "Argentina",
+        "Mexico"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/aUKZhamj0u4/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Republic of Ireland v Côte d'Ivoire | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "1fgYaNNS83s",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-30",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/1fgYaNNS83s/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Belgium v Saudi Arabia | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "pW6TvgpSM6Y",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-30",
+      "category": "Highlights",
+      "team": [
+        "Belgium",
+        "Saudi Arabia"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/pW6TvgpSM6Y/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Brazil v Mozambique | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "JldIa-pCM6k",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-30",
+      "category": "Highlights",
+      "team": [
+        "Brazil"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/JldIa-pCM6k/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Croatia v Uruguay | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "r-zLpkWMpFg",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-30",
+      "category": "Highlights",
+      "team": [
+        "Croatia",
+        "Uruguay"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/r-zLpkWMpFg/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Italy v Tajikistan | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "VoKyXTu9qH4",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-30",
+      "category": "Highlights",
+      "team": [
+        "Italy"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/VoKyXTu9qH4/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "10-Minute Match | Mbappe Equals Messi | France Progress Past Paraguay | 2026 World Cup",
+      "videoId": "UJRSQ2WfKZE",
+      "channel": "FIFA",
+      "publishedAt": "2026-11-30",
+      "category": "Highlights",
+      "team": [
+        "France",
+        "Paraguay"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/UJRSQ2WfKZE/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "Switzerland v Colombia | Round of 16 | 2026 World Cup EXTENDED HIGHLIGHTS",
       "videoId": "Rdm_xCQZYIU",
@@ -102,40 +249,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/xB1aVksbDL4/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "4 Goals In 60 Seconds | Tunisia v Japan | World Cup 2026",
-      "videoId": "NKsMbfxLF18",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-29",
-      "category": "Highlights",
-      "team": [
-        "Japan",
-        "Tunisia"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/NKsMbfxLF18/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "60 Seconds: Late Uruguay Equaliser Denies Saudi Arabia | 2026 World Cup",
-      "videoId": "xWZ7EI1r0MU",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-29",
-      "category": "Highlights",
-      "team": [
-        "Uruguay",
-        "Saudi Arabia"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/xWZ7EI1r0MU/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
@@ -304,124 +417,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/XRKmd1Xvr-0/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Uzbekistan vs Papua New Guinea Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
-      "videoId": "echrCvkwM8s",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-28",
-      "category": "Highlights",
-      "team": [
-        "Brazil"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/echrCvkwM8s/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Hosts Keep Hopes Alive | USA v Bosnia and Herzegovina | 2026 World Cup EXTENDED HIGHLIGHTS",
-      "videoId": "BsdJ1v1-OCg",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-28",
-      "category": "Highlights",
-      "team": [
-        "USA",
-        "Bosnia"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/BsdJ1v1-OCg/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Ghana vs Ecuador Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
-      "videoId": "sOcv_ytbv_A",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-28",
-      "category": "Highlights",
-      "team": [
-        "Brazil",
-        "Ecuador",
-        "Ghana"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/sOcv_ytbv_A/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Kane Keeps England Alive | Congo DR Bow Out | 2026 World Cup EXTENDED HIGHLIGHTS",
-      "videoId": "t_Zb5-b4cOM",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-28",
-      "category": "Highlights",
-      "team": [
-        "England"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/t_Zb5-b4cOM/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Chinese Taipei vs South Africa Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
-      "videoId": "hJKkoZFxg_4",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-28",
-      "category": "Highlights",
-      "team": [
-        "Brazil",
-        "South Africa"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/hJKkoZFxg_4/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "10-Minute Match | Round of 32 | France v Sweden | 2026 World Cup",
-      "videoId": "fwxfkAmtAGk",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-28",
-      "category": "Highlights",
-      "team": [
-        "France",
-        "Sweden"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/fwxfkAmtAGk/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "10-Minute Match | Round of 32 | Paraguay v Germany | 2026 World Cup",
-      "videoId": "AotcXmY0OtQ",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-28",
-      "category": "Highlights",
-      "team": [
-        "Germany",
-        "Paraguay"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/AotcXmY0OtQ/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
