@@ -1,11 +1,87 @@
 {
-  "lastUpdated": "2026-11-30T20:57:13.378Z",
+  "lastUpdated": "2026-12-01T09:49:17.283Z",
   "featured": {
-    "match": "hlSIg-5i5aI",
-    "highlight": "hlSIg-5i5aI",
+    "match": "iTLw9widZFw",
+    "highlight": "iTLw9widZFw",
     "interview": "zjDh0Bc4UM0"
   },
   "videos": [
+    {
+      "title": "Tense Group D Decider | Paraguay v Australia | 2026 FIFA World Cup Highlights",
+      "videoId": "iTLw9widZFw",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [
+        "Australia",
+        "Paraguay"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/iTLw9widZFw/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Colombia Edge Past Ghana To Secure Last 16 Spot | 2026 World Cup EXTENDED HIGHLIGHTS",
+      "videoId": "R0_hSXBe4Mo",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [
+        "Colombia",
+        "Ghana"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/R0_hSXBe4Mo/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Sorting out all the controversy in Arsenal vs. Man City match 👀 | ESPN FC",
+      "videoId": "b7Awf0Keipo",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/b7Awf0Keipo/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Should coaches be allowed to challenge calls? 🤔 Man City vs. Arsenal fallout | ESPN FC Extra Time",
+      "videoId": "7PbBbvM18y4",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/7PbBbvM18y4/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "What to make of the MADNESS between Arsenal and Man City 😳 | ESPN FC",
+      "videoId": "3d13xpF06HM",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/3d13xpF06HM/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "Spain v Uzbekistan | HIGHLIGHTS | FIFA U-17 World Cup 2026",
       "videoId": "hlSIg-5i5aI",
@@ -187,6 +263,34 @@
       "fixtureTeams": null
     },
     {
+      "title": "Can Manchester United or Chelsea turn things around this week? | ESPN FC",
+      "videoId": "Y5ogNDzkU6Q",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-11-30",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/Y5ogNDzkU6Q/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Espanyol vs. Getafe | LALIGA Highlights | ESPN FC",
+      "videoId": "gITYsFiu7ZM",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-11-30",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/gITYsFiu7ZM/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
       "title": "Last Dance For Ronaldo | Portugal v Spain | 2026 World Cup EXTENDED HIGHLIGHTS",
       "videoId": "wz8MXEXUQ8w",
       "channel": "FIFA",
@@ -215,40 +319,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/9idTiJFgIuk/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "10-Minute Match | Salah Survives Shootout | Australia v Egypt | 2026 World Cup",
-      "videoId": "YeCYqZicIqs",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-29",
-      "category": "Highlights",
-      "team": [
-        "Australia",
-        "Egypt"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/YeCYqZicIqs/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Ecuador Secure Knockout Spot By Beating Germany | 2026 World Cup Match Highlights",
-      "videoId": "xB1aVksbDL4",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-29",
-      "category": "Highlights",
-      "team": [
-        "Germany",
-        "Ecuador"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/xB1aVksbDL4/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
@@ -389,76 +459,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/lFIeVgde-Sc/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "FULL REACTION to Man United’s 4-0 loss to Brentford + Real Madrid lose to Alaves | ESPN FC",
-      "videoId": "T4NU4ILWIIo",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-29",
-      "category": "Viral",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/T4NU4ILWIIo/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Is Cole Palmer a one-season wonder? 😳 | ESPN FC Extra Time",
-      "videoId": "XRKmd1Xvr-0",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-29",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/XRKmd1Xvr-0/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "'RIDICULOUS!' - Craig Burley on Mourinho's comments on Bellingham's VAR penalty in loss 😬 | ESPN FC",
-      "videoId": "GMpRWWv4YIA",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-28",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/GMpRWWv4YIA/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Chelsea LOW in confidence? Fallout from loss to Nottingham Forest | ESPN FC",
-      "videoId": "w85ZMW1O0jo",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-28",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/w85ZMW1O0jo/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Man United's players are ‘NOT GOOD ENOUGH’ 😳 Reaction to 4-0 loss vs. Brentford | ESPN FC",
-      "videoId": "mN1rdtSUa78",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-28",
-      "category": "Viral",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/mN1rdtSUa78/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
