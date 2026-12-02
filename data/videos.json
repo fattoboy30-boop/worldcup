@@ -1,11 +1,252 @@
 {
-  "lastUpdated": "2026-12-01T09:49:17.283Z",
+  "lastUpdated": "2026-12-02T07:40:01.234Z",
   "featured": {
-    "match": "iTLw9widZFw",
-    "highlight": "iTLw9widZFw",
-    "interview": "zjDh0Bc4UM0"
+    "match": "a6Nv7ySgS9M",
+    "highlight": "a6Nv7ySgS9M",
+    "interview": "aJz-qcKyXMI"
   },
   "videos": [
+    {
+      "title": "60 Seconds Of Dutch Dominance | Netherlands v Sweden | 2026 World Cup",
+      "videoId": "a6Nv7ySgS9M",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-02",
+      "category": "Highlights",
+      "team": [
+        "Netherlands",
+        "Sweden"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/a6Nv7ySgS9M/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Whip From Wissa Completes Congo DR's Comeback | Congo DR v Uzbekistan | 2026 World Cup Highlights",
+      "videoId": "oqFMSL2vw_Y",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-02",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/oqFMSL2vw_Y/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Jason Wilcox leaves Man United + Mikel Arteta speaks on Arsenal vs. Man City controversy | ESPN FC",
+      "videoId": "gQ0n6dHupwE",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-02",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/gQ0n6dHupwE/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "South Africa vs Ecuador Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "videoId": "XNBENygo258",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [
+        "Brazil",
+        "Ecuador",
+        "South Africa"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/XNBENygo258/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Uzbekistan vs Ghana Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "videoId": "ctQWNl9QlPw",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [
+        "Brazil",
+        "Ghana"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/ctQWNl9QlPw/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Venezuela v Algeria | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "pIhm6HZ95Ps",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [
+        "Algeria"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/pIhm6HZ95Ps/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "France v Uganda | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "exNDOfdsp-Q",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [
+        "France"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/exNDOfdsp-Q/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Papua New Guinea v Chinese Taipei Highlights FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "videoId": "hBQsBwqxvS8",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [
+        "Brazil"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/hBQsBwqxvS8/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Egypt v Colombia | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "Xz9XCLc1o8I",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [
+        "Colombia",
+        "Egypt"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/Xz9XCLc1o8I/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Greece v Ecuador | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "W8m20hyzfgg",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [
+        "Ecuador"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/W8m20hyzfgg/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Serbia v China PR | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "G8akIJw27GY",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [
+        "Serbia"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/G8akIJw27GY/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Korea Republic v Japan | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "mXTLQaEUoVs",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [
+        "Japan"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/mXTLQaEUoVs/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Mali v Dominican Republic | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "KfW9w-lP7Hs",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/KfW9w-lP7Hs/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Australia v Senegal | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "GSZemW4tfwk",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [
+        "Senegal",
+        "Australia"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/GSZemW4tfwk/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Argentina’s Incredible Fightback Against Egypt | FIFA World Cup 2026 EXTENDED HIGHLIGHTS",
+      "videoId": "aJz-qcKyXMI",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-01",
+      "category": "Viral",
+      "team": [
+        "Argentina",
+        "Egypt"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/aJz-qcKyXMI/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "Tense Group D Decider | Paraguay v Australia | 2026 FIFA World Cup Highlights",
       "videoId": "iTLw9widZFw",
@@ -24,18 +265,57 @@
       "fixtureTeams": null
     },
     {
-      "title": "Colombia Edge Past Ghana To Secure Last 16 Spot | 2026 World Cup EXTENDED HIGHLIGHTS",
-      "videoId": "R0_hSXBe4Mo",
-      "channel": "FIFA",
+      "title": "Does Jason Wilcox leaving Man United help them avoid relegation? | ESPN FC Extra Time",
+      "videoId": "NP38F6Bq3g8",
+      "channel": "ESPN FC",
       "publishedAt": "2026-12-01",
       "category": "Highlights",
-      "team": [
-        "Colombia",
-        "Ghana"
-      ],
+      "team": [],
       "duration": "N/A",
       "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/R0_hSXBe4Mo/mqdefault.jpg",
+      "thumbnail": "https://img.youtube.com/vi/NP38F6Bq3g8/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Big matches 👀 Previewing Barcelona vs. Atlético Madrid and Real Sociedad vs. Real Madrid | ESPN FC",
+      "videoId": "8hWx883RM-4",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/8hWx883RM-4/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "‘He makes Arsenal UNLIKEABLE’ 😳 REACTION to Arteta’s comments on Arsenal vs. Man City | ESPN FC",
+      "videoId": "zuFCcxG_lIY",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-01",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/zuFCcxG_lIY/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "🚨 BREAKING: Man United director of football Jason Wilcox leaves the club | ESPN FC",
+      "videoId": "GLtW6ybsdrw",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-01",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/GLtW6ybsdrw/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
@@ -83,186 +363,6 @@
       "fixtureTeams": null
     },
     {
-      "title": "Spain v Uzbekistan | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "videoId": "hlSIg-5i5aI",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-30",
-      "category": "Highlights",
-      "team": [
-        "Spain"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/hlSIg-5i5aI/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Chile v Morocco | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "videoId": "B7WqglXu7uA",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-30",
-      "category": "Highlights",
-      "team": [
-        "Morocco",
-        "Chile"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/B7WqglXu7uA/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Mexico v Argentina | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "videoId": "aUKZhamj0u4",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-30",
-      "category": "Highlights",
-      "team": [
-        "Argentina",
-        "Mexico"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/aUKZhamj0u4/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Republic of Ireland v Côte d'Ivoire | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "videoId": "1fgYaNNS83s",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-30",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/1fgYaNNS83s/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Belgium v Saudi Arabia | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "videoId": "pW6TvgpSM6Y",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-30",
-      "category": "Highlights",
-      "team": [
-        "Belgium",
-        "Saudi Arabia"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/pW6TvgpSM6Y/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Brazil v Mozambique | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "videoId": "JldIa-pCM6k",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-30",
-      "category": "Highlights",
-      "team": [
-        "Brazil"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/JldIa-pCM6k/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Croatia v Uruguay | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "videoId": "r-zLpkWMpFg",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-30",
-      "category": "Highlights",
-      "team": [
-        "Croatia",
-        "Uruguay"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/r-zLpkWMpFg/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Italy v Tajikistan | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "videoId": "VoKyXTu9qH4",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-30",
-      "category": "Highlights",
-      "team": [
-        "Italy"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/VoKyXTu9qH4/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "10-Minute Match | Mbappe Equals Messi | France Progress Past Paraguay | 2026 World Cup",
-      "videoId": "UJRSQ2WfKZE",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-30",
-      "category": "Highlights",
-      "team": [
-        "France",
-        "Paraguay"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/UJRSQ2WfKZE/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Switzerland v Colombia | Round of 16 | 2026 World Cup EXTENDED HIGHLIGHTS",
-      "videoId": "Rdm_xCQZYIU",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-30",
-      "category": "Highlights",
-      "team": [
-        "Colombia",
-        "Switzerland"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/Rdm_xCQZYIU/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "GOALS & HIGHLIGHTS | Iran 2 - 2 New Zealand | 2026 World Cup",
-      "videoId": "gYgisl-JGXk",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-30",
-      "category": "Highlights",
-      "team": [
-        "Iran"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/gYgisl-JGXk/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
       "title": "Can Manchester United or Chelsea turn things around this week? | ESPN FC",
       "videoId": "Y5ogNDzkU6Q",
       "channel": "ESPN FC",
@@ -286,39 +386,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/gITYsFiu7ZM/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Last Dance For Ronaldo | Portugal v Spain | 2026 World Cup EXTENDED HIGHLIGHTS",
-      "videoId": "wz8MXEXUQ8w",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-29",
-      "category": "Highlights",
-      "team": [
-        "Spain",
-        "Portugal"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/wz8MXEXUQ8w/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "10-Minute Match | Messi Meets Vozinha | Argentina v Cabo Verde | 2026 World Cup",
-      "videoId": "9idTiJFgIuk",
-      "channel": "FIFA",
-      "publishedAt": "2026-11-29",
-      "category": "Highlights",
-      "team": [
-        "Argentina"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/9idTiJFgIuk/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
@@ -389,76 +456,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/2r5NacgXDiE/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "'Man City should be FURIOUS!' 😡 - Craig Burley on being denied a last-gasp penalty appeal | ESPN FC",
-      "videoId": "sh_rCu4SpN8",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-29",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/sh_rCu4SpN8/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Reactions to Jude Bellingham’s statement after red card vs. Alaves 😳 | ESPN FC",
-      "videoId": "mH_nRHRbbZ8",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-29",
-      "category": "Viral",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/mH_nRHRbbZ8/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Raphinha HAT TRICK 🔥 | Deportivo vs. Barcelona | LALIGA Highlights | ESPN FC",
-      "videoId": "3yKw3JaIRj0",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-29",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/3yKw3JaIRj0/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Valencia vs. Osasuna | LALIGA Highlights | ESPN FC",
-      "videoId": "uV-pfWL_ZeU",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-29",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/uV-pfWL_ZeU/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Son Heung-Min scores a brace as LAFC wins Game 2 vs. St. Louis CITY SC | ESPN FC",
-      "videoId": "lFIeVgde-Sc",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-11-29",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/lFIeVgde-Sc/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
