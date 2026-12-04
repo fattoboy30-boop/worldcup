@@ -1,11 +1,57 @@
 {
-  "lastUpdated": "2026-12-04T07:05:07.612Z",
+  "lastUpdated": "2026-12-04T16:42:41.290Z",
   "featured": {
-    "match": "lHmbEYEdjOY",
-    "highlight": "lHmbEYEdjOY",
+    "match": "eKzjUqaJ3Vc",
+    "highlight": "eKzjUqaJ3Vc",
     "interview": "eJPVTNYHYVE"
   },
   "videos": [
+    {
+      "title": "Mali v Venezuela | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "eKzjUqaJ3Vc",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-04",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/eKzjUqaJ3Vc/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Record Breaker! Mbappe Becomes France's All-Time Top Scorer",
+      "videoId": "af6hbHyQn34",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-04",
+      "category": "Highlights",
+      "team": [
+        "France"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/af6hbHyQn34/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Vozinha Steals The Show | Spain v Cabo Verde | 2026 World Cup",
+      "videoId": "QUWtA5r0fKU",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-04",
+      "category": "Highlights",
+      "team": [
+        "Spain"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/QUWtA5r0fKU/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "Mostafa Shobeir's EPIC Penalty Save Against Iran",
       "videoId": "lHmbEYEdjOY",
@@ -23,7 +69,7 @@
       "fixtureTeams": null
     },
     {
-      "title": "60 Second Highlights | Japan v Sweden | 2026 World Cup",
+      "title": "Japan v Sweden In Just 60 Seconds! | 2026 FIFA World Cup HIGHLIGHTS",
       "videoId": "UCdmQYCe9f4",
       "channel": "FIFA",
       "publishedAt": "2026-12-04",
@@ -402,54 +448,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/b7jBMCcOqIc/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Paraguay v Germany | FULL PENALTY SHOOTOUT | Round Of 32 | 2026 World Cup",
-      "videoId": "rB3FBnEqYH4",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-02",
-      "category": "Highlights",
-      "team": [
-        "Germany",
-        "Paraguay"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/rB3FBnEqYH4/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Manzambi's Statement World Cup Arrival",
-      "videoId": "ts8IEv-6NnU",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-02",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/ts8IEv-6NnU/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Portugal v Croatia| Round Of 32 | 2026 World Cup EXTENDED HIGHLIGHTS",
-      "videoId": "2J0HBvTKPY0",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-02",
-      "category": "Highlights",
-      "team": [
-        "Portugal",
-        "Croatia"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/2J0HBvTKPY0/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
