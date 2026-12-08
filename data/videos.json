@@ -1,11 +1,106 @@
 {
-  "lastUpdated": "2026-12-08T04:05:02.961Z",
+  "lastUpdated": "2026-12-08T16:21:43.896Z",
   "featured": {
-    "match": "0pXhPaGA6zM",
-    "highlight": "0pXhPaGA6zM",
-    "interview": "u438Zv-GOK4"
+    "match": "CP6aAfevyAU",
+    "highlight": "CP6aAfevyAU",
+    "interview": "CP6aAfevyAU"
   },
   "videos": [
+    {
+      "title": "England v Ghana Stays Goalless | 2026 World Cup Highlights",
+      "videoId": "CP6aAfevyAU",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-08",
+      "category": "Highlights",
+      "team": [
+        "England",
+        "Ghana"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/CP6aAfevyAU/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Haaland Stuns Brazil!",
+      "videoId": "x-8-KDdEhVk",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-08",
+      "category": "Highlights",
+      "team": [
+        "Brazil"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/x-8-KDdEhVk/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Spain's Knockout Statement | Spain v Austria | 2026 World Cup EXTENDED HIGHLIGHTS",
+      "videoId": "NqlgwtchUmc",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-08",
+      "category": "Highlights",
+      "team": [
+        "Spain",
+        "Austria"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/NqlgwtchUmc/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Relive All Of Gakpo's Goals From The 2026 World Cup",
+      "videoId": "gTHSUxzDscc",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-08",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/gTHSUxzDscc/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "The 0 - 0 Draw That Had It All | Belgium v IR Iran | 2026 World Cup",
+      "videoId": "m0bAkpY6KSU",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-08",
+      "category": "Highlights",
+      "team": [
+        "Belgium",
+        "Iran"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/m0bAkpY6KSU/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Off The Bench And Straight Into The Net By Gueye",
+      "videoId": "I3RQN_2JuvA",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-08",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/I3RQN_2JuvA/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "Top Goals From Group B | Canada, Qatar, Switzerland, Bosnia and Herzegovina | 2026 World Cup",
       "videoId": "0pXhPaGA6zM",
@@ -35,6 +130,62 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/osv-VxvQ0nk/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Messi says it’s just natural 😂✨",
+      "videoId": "59jQB1oqKIA",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-08",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/59jQB1oqKIA/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Messi on if he’s thought about extending his Inter Miami contract 🥲",
+      "videoId": "Zq9jr2O43zQ",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-08",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/Zq9jr2O43zQ/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "He snapped 😅 (via @fcbarcelona/TT)",
+      "videoId": "yjr_Gc10yCk",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-08",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/yjr_Gc10yCk/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Messi on if he’s thought about extending his Inter Miami contract 🥲",
+      "videoId": "0ZvqqGgtCk4",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-08",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/0ZvqqGgtCk4/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
@@ -154,53 +305,6 @@
       "fixtureTeams": null
     },
     {
-      "title": "Summerville Group Stage Stunners",
-      "videoId": "hTYv4h0cEj4",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-07",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/hTYv4h0cEj4/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "GOALS & HIGHLIGHTS | Egypt v IR Iran | 2026 World Cup",
-      "videoId": "27VEGhLdpiI",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-07",
-      "category": "Highlights",
-      "team": [
-        "Iran",
-        "Egypt"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/27VEGhLdpiI/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Mexico's Picture Perfect Finishes",
-      "videoId": "3GoFhEXsQKA",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-07",
-      "category": "Highlights",
-      "team": [
-        "Mexico"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/3GoFhEXsQKA/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
       "title": "Pochettino and Maresca both having to walk a tight line | ESPN FC",
       "videoId": "1HG-qNKNd7o",
       "channel": "ESPN FC",
@@ -229,7 +333,7 @@
       "fixtureTeams": null
     },
     {
-      "title": "'Liverpool didn’t turn up at all' ���� Melchiot reacts to Chelsea’s 3-0 win | ESPN FC",
+      "title": "'Liverpool didn’t turn up at all' 👀 Melchiot reacts to Chelsea’s 3-0 win | ESPN FC",
       "videoId": "ZU_8udqTTxw",
       "channel": "ESPN FC",
       "publishedAt": "2026-12-07",
@@ -350,107 +454,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/IlhsHBmgFj4/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Matchday Reaction ⚽ Dropped points from Real Madrid and Arsenal | ESPN FC",
-      "videoId": "u438Zv-GOK4",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-07",
-      "category": "Viral",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/u438Zv-GOK4/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "STUNNING Zico Header Equaliser",
-      "videoId": "-Py94HNeC_g",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-06",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/-Py94HNeC_g/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Smooth like Tunkara 🇪🇸",
-      "videoId": "pUajzZoavRM",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-06",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/pUajzZoavRM/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Dembele First-Half Hattrick As France Fire Four Past Norway | 2026 World Cup Highlights",
-      "videoId": "GvD_OPllz8s",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-06",
-      "category": "Highlights",
-      "team": [
-        "France",
-        "Norway"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/GvD_OPllz8s/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Reaction to Real Madrid’s 1-1 draw vs. Athletic Club 🍿 8 PTS behind Barca in LALIGA | ESPN FC",
-      "videoId": "KnWENViPpa0",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-06",
-      "category": "Viral",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/KnWENViPpa0/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Avram Glazer said protests were ‘disappointing to see’ before Man United’s match | ESPN FC",
-      "videoId": "5tl9WpvQXLI",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-06",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/5tl9WpvQXLI/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "'The detail is absolutely DAMNING for Man City' - Mark Ogden on PL's guilty verdict 😳 | ESPN FC",
-      "videoId": "WC1uzKFRCGk",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-06",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/WC1uzKFRCGk/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
