@@ -1,11 +1,94 @@
 {
-  "lastUpdated": "2026-12-10T06:36:32.561Z",
+  "lastUpdated": "2026-12-10T23:50:54.522Z",
   "featured": {
-    "match": "YuHD8BrMYxI",
-    "highlight": "YuHD8BrMYxI",
-    "interview": "4mStWtnjtbA"
+    "match": "fOXq2RAmKK4",
+    "highlight": "fOXq2RAmKK4",
+    "interview": "P9ONnyfhiLY"
   },
   "videos": [
+    {
+      "title": "France v Italy | Semi-Final | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "fOXq2RAmKK4",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-10",
+      "category": "Highlights",
+      "team": [
+        "France",
+        "Italy"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/fOXq2RAmKK4/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Spain v Senegal | Semi-Final | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "videoId": "4Q4eWpzt8Vo",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-10",
+      "category": "Highlights",
+      "team": [
+        "Spain",
+        "Senegal"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/4Q4eWpzt8Vo/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Jude Bellingham Saves England AGAIN!",
+      "videoId": "HddSYFJi0pQ",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-10",
+      "category": "Highlights",
+      "team": [
+        "England"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/HddSYFJi0pQ/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Spain Cruise Past Austria Into The Round of 16 | 2026 World Cup Highlights",
+      "videoId": "oKBu-k8gZaI",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-10",
+      "category": "Highlights",
+      "team": [
+        "Spain",
+        "Austria"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/oKBu-k8gZaI/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Sarr At The Double v Norway",
+      "videoId": "niXOTXFT5Gw",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-10",
+      "category": "Highlights",
+      "team": [
+        "Norway"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/niXOTXFT5Gw/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "Mo Salah Lights The Spark For Egypt's Comeback v New Zealand | 2026 World Cup Highlights",
       "videoId": "YuHD8BrMYxI",
@@ -32,6 +115,62 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/LM7tL2LQoYw/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Why do people think Mauricio Pochettino will be Manchester United’s savior? | ESPN FC Extra Time",
+      "videoId": "yXefCRIOX-w",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-10",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/yXefCRIOX-w/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "'Everybody is becoming average' - Frank Leboeuf on the quality of the Premier League | ESPN FC",
+      "videoId": "RIuCvlyD4Wc",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-10",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/RIuCvlyD4Wc/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "'Still time for him to make a comeback' - Ian Darke on Vini Jr.'s role at Real Madrid | ESPN FC",
+      "videoId": "_g-_HbMHA30",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-10",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/_g-_HbMHA30/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Reaction to Arteta's comments on Arsenal's loss + Is Mbappe the best striker in the world? | ESPN FC",
+      "videoId": "P9ONnyfhiLY",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-10",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/P9ONnyfhiLY/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
@@ -175,84 +314,6 @@
       "fixtureTeams": null
     },
     {
-      "title": "Touch & Finish | Sarr Smashes Home For Senegal",
-      "videoId": "4F6r5M-t4cQ",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-09",
-      "category": "Highlights",
-      "team": [
-        "Senegal"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/4F6r5M-t4cQ/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "60 Second Highlights | Saudi Arabia v Cabo Verde | 2026 World Cup",
-      "videoId": "HLETwusNFmA",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-09",
-      "category": "Highlights",
-      "team": [
-        "Saudi Arabia"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/HLETwusNFmA/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "De Ketelaere's World Cup Brace v USA!",
-      "videoId": "3HMUqAF-zEk",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-09",
-      "category": "Highlights",
-      "team": [
-        "USA"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/3HMUqAF-zEk/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Clinical Colombia Put Three Past Uzbekistan | 2026 World Cup Highlights",
-      "videoId": "t1RMw5uqDAs",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-09",
-      "category": "Highlights",
-      "team": [
-        "Colombia"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/t1RMw5uqDAs/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Incredible Double Save To Stop Mbappe!",
-      "videoId": "4mStWtnjtbA",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-09",
-      "category": "Viral",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/4mStWtnjtbA/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
       "title": "Have we just witnessed the end of an era for Vini Jr.? | ESPN FC Extra Time",
       "videoId": "Nn2VJauqc9k",
       "channel": "ESPN FC",
@@ -388,62 +449,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/KWorSZQxEAQ/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "'We want to see you play forever, but we understand your position' 🗣️ Messi: 'Thank you so much'",
-      "videoId": "xg1UYtl6ac4",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-08",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/xg1UYtl6ac4/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Messi on Inter Miami only winning six matches in their first season at their new stadium 😂",
-      "videoId": "L-4k2WHAbh0",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-08",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/L-4k2WHAbh0/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Messi says it’s just natural 😂✨",
-      "videoId": "59jQB1oqKIA",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-08",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/59jQB1oqKIA/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "He snapped 😅 (via @fcbarcelona/TT)",
-      "videoId": "yjr_Gc10yCk",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-08",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/yjr_Gc10yCk/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
