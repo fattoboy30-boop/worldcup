@@ -1,11 +1,59 @@
 {
-  "lastUpdated": "2026-12-17T23:25:54.098Z",
+  "lastUpdated": "2026-12-18T04:36:19.844Z",
   "featured": {
-    "match": "V9hPkzZz8uY",
-    "highlight": "V9hPkzZz8uY",
-    "interview": "G85_5vM_oiU"
+    "match": "8tgchfCf0UU",
+    "highlight": "8tgchfCf0UU",
+    "interview": "_wN53zappYU"
   },
   "videos": [
+    {
+      "title": "Group H Know How To Score Great Goals | Spain, Cabo Verde, Uruguay, Saudi Arabia | 2026 World Cup",
+      "videoId": "8tgchfCf0UU",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [
+        "Spain",
+        "Uruguay",
+        "Saudi Arabia"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/8tgchfCf0UU/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Sano's First World Cup Goal v Brazil",
+      "videoId": "1SBQVTAqoAE",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [
+        "Brazil"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/1SBQVTAqoAE/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Endrick wants to leave Real Madrid 😳 What's next for his future⁉️ | ESPN FC",
+      "videoId": "JKXJEbAxj9w",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/JKXJEbAxj9w/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "Haaland Keeps Norway's World Cup Dream Alive | Brazil v Norwayl | 2026 World Cup Highlights",
       "videoId": "V9hPkzZz8uY",
@@ -19,6 +67,48 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/V9hPkzZz8uY/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Ale Moreno HITS OUT at Endrick's comments + Haaland to Real Madrid or Barca? 👀 | ESPN FC Extra Time",
+      "videoId": "89HKfWHewns",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-17",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/89HKfWHewns/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Can Man City rely on Rayan Cherki? REACTION to Enzo Maresca's comments 👀 | ESPN FC",
+      "videoId": "_wN53zappYU",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-17",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/_wN53zappYU/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Thomas Muller criticizes MLS lacking a relegation system 👀 'NOT GONNA HAPPEN' - Ale Moreno | ESPN FC",
+      "videoId": "NXFCKZEM41A",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-17",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/NXFCKZEM41A/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
@@ -52,7 +142,7 @@
       "fixtureTeams": null
     },
     {
-      "title": "Round of 32: Real Avila vs. Real Madrid | Copa del Rey Highlights | ESPN FC",
+      "title": "Real Avila vs. Real Madrid | Copa del Rey Highlights | ESPN FC",
       "videoId": "ADgJYhNrozY",
       "channel": "ESPN FC",
       "publishedAt": "2026-12-17",
@@ -254,34 +344,6 @@
       "fixtureTeams": null
     },
     {
-      "title": "Alexia Putellas EXCLUSIVE: From Barcelona quadruple to... | ESPN FC",
-      "videoId": "tIDI-9MJcqk",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-16",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/tIDI-9MJcqk/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Copa del Rey + Carabao Cup Reaction 🚨 Barca & City both win | ESPN FC",
-      "videoId": "1h7wlqflhXE",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-16",
-      "category": "Viral",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/1h7wlqflhXE/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
       "title": "Ali Owan Scores Jordan's FIRST World Cup Goal",
       "videoId": "GBbkrHssEZs",
       "channel": "FIFA",
@@ -380,65 +442,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/nQqrLEMlN4E/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Will Bruno Fernandes step up for Manchester United? | ESPN FC Extra Time",
-      "videoId": "QXdGICtgKeQ",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-15",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/QXdGICtgKeQ/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Erling Haaland linked with Barcelona 👀 The panel debates if it should happen | ESPN FC",
-      "videoId": "Rvn3S_j9De8",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-15",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/Rvn3S_j9De8/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Mahrez At The Back Post!",
-      "videoId": "Yu5vr_nEllE",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-14",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/Yu5vr_nEllE/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "60 Second Highlights | Croatia v Ghana | 2026 World Cup",
-      "videoId": "Ax-piumKvfQ",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-14",
-      "category": "Highlights",
-      "team": [
-        "Croatia",
-        "Ghana"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/Ax-piumKvfQ/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
