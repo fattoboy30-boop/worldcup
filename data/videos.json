@@ -1,11 +1,28 @@
 {
-  "lastUpdated": "2026-12-18T16:42:17.123Z",
+  "lastUpdated": "2026-12-18T20:58:48.799Z",
   "featured": {
-    "match": "CNHDIkv5jtg",
-    "highlight": "CNHDIkv5jtg",
+    "match": "N0y4lnD4bB8",
+    "highlight": "N0y4lnD4bB8",
     "interview": "_wN53zappYU"
   },
   "videos": [
+    {
+      "title": "Ronaldo And Ramos To The Rescue | Portugal v Croatia | 2026 World Cup Highlights",
+      "videoId": "N0y4lnD4bB8",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [
+        "Portugal",
+        "Croatia"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/N0y4lnD4bB8/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "Mbappe and France Breeze Past Sweden In Style | World Cup 2026 Highlights",
       "videoId": "CNHDIkv5jtg",
@@ -433,23 +450,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/JR1FqL3y4rA/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Portugal v Spain | Round of 16 | 2026 World Cup Highlights",
-      "videoId": "Cn_77SOtSZI",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-15",
-      "category": "Highlights",
-      "team": [
-        "Spain",
-        "Portugal"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/Cn_77SOtSZI/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
