@@ -1,9 +1,464 @@
 {
-  "lastUpdated": "2026-12-19T05:58:50.228Z",
+  "lastUpdated": "2026-12-19T11:51:59.880Z",
   "featured": {
-    "match": "",
-    "highlight": "",
-    "interview": ""
+    "match": "jLkyDOeZpvg",
+    "highlight": "jLkyDOeZpvg",
+    "interview": "_wN53zappYU"
   },
-  "videos": []
+  "videos": [
+    {
+      "title": "60 Second Highlights | Cote d'Ivoire v Norway | 2026 World Cup",
+      "videoId": "jLkyDOeZpvg",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-19",
+      "category": "Highlights",
+      "team": [
+        "Norway"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/jLkyDOeZpvg/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Gill's Penalty Saves v Germany",
+      "videoId": "hvJ3k_UXFwU",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-19",
+      "category": "Highlights",
+      "team": [
+        "Germany"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/hvJ3k_UXFwU/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "MLS CUP FINAL 🏆Vancouver Whitecaps vs. New England Revolution | MLS Highlights | ESPN FC",
+      "videoId": "acWAeFHTbUc",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-19",
+      "category": "Highlights",
+      "team": [
+        "England"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/acWAeFHTbUc/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Ronaldo And Ramos To The Rescue | Portugal v Croatia | 2026 World Cup Highlights",
+      "videoId": "N0y4lnD4bB8",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [
+        "Portugal",
+        "Croatia"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/N0y4lnD4bB8/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Mbappe and France Breeze Past Sweden In Style | World Cup 2026 Highlights",
+      "videoId": "CNHDIkv5jtg",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [
+        "France",
+        "Sweden"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/CNHDIkv5jtg/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Alex Baena Seals Top Spot In Group H For Spain!",
+      "videoId": "g4R49ARBm3Q",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [
+        "Spain"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/g4R49ARBm3Q/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "A Day in the Life of Moara Miranda | FIFA Women's World Cup Brazil 2027™",
+      "videoId": "uExhaU_wh7U",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [
+        "Brazil",
+        "Iran"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/uExhaU_wh7U/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Group H Know How To Score Great Goals | Spain, Cabo Verde, Uruguay, Saudi Arabia | 2026 World Cup",
+      "videoId": "8tgchfCf0UU",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [
+        "Spain",
+        "Uruguay",
+        "Saudi Arabia"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/8tgchfCf0UU/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Sano's First World Cup Goal v Brazil",
+      "videoId": "1SBQVTAqoAE",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [
+        "Brazil"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/1SBQVTAqoAE/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Why did the USMNT sign Roberto Martínez NOW? Is this the right decision? | ESPN FC",
+      "videoId": "Pj9Cn_KSpL4",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/Pj9Cn_KSpL4/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Would you rather take your talents to Man City or Man United? 🤔 | ESPN FC Extra Time",
+      "videoId": "Pbv1iEs5ces",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/Pbv1iEs5ces/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Fallout from Endrick's comments about wanting to leave Real Madrid for more minutes | ESPN FC",
+      "videoId": "R_KWvvfDHaA",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/R_KWvvfDHaA/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "'It doesn't seem to add up' - Nedum on Enzo Maresca's Man City transfer comments 😬 | ESPN FC",
+      "videoId": "WvPOk3sbaYk",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/WvPOk3sbaYk/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Where will Nusa and Schlotterbeck go? + Bayern Munich's injuries woes | ESPN FC",
+      "videoId": "TNSHd8gSfb4",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [
+        "USA"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/TNSHd8gSfb4/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "'If you think there will be more candidates in the summer, why not wait?' - Herculez Gomez | ESPN FC",
+      "videoId": "7UVmb6zotgw",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/7UVmb6zotgw/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "USMNT HIRE ROBERTO MARTINEZ 🚨 Herculez Gomez questions decision, 'rushed' timing 👀 | Futbol Americas",
+      "videoId": "xEX152Y09Gk",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/xEX152Y09Gk/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "The most UNFORTUNATE goal from the penalty spot | ESPN FC",
+      "videoId": "45jvlqpIkYQ",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/45jvlqpIkYQ/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Would Luke Littler KEEP 🤝 or TRANSFER 💰 these Manchester United players? 👀",
+      "videoId": "s9A908mj75c",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/s9A908mj75c/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Endrick wants to leave Real Madrid 😳 What's next for his future⁉️ | ESPN FC",
+      "videoId": "JKXJEbAxj9w",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-18",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/JKXJEbAxj9w/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Haaland Keeps Norway's World Cup Dream Alive | Brazil v Norwayl | 2026 World Cup Highlights",
+      "videoId": "V9hPkzZz8uY",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-17",
+      "category": "Highlights",
+      "team": [
+        "Brazil",
+        "Norway"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/V9hPkzZz8uY/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Ale Moreno HITS OUT at Endrick's comments + Haaland to Real Madrid or Barca? 👀 | ESPN FC Extra Time",
+      "videoId": "89HKfWHewns",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-17",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/89HKfWHewns/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Can Man City rely on Rayan Cherki? REACTION to Enzo Maresca's comments 👀 | ESPN FC",
+      "videoId": "_wN53zappYU",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-17",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/_wN53zappYU/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Thomas Muller criticizes MLS lacking a relegation system 👀 'NOT GONNA HAPPEN' - Ale Moreno | ESPN FC",
+      "videoId": "NXFCKZEM41A",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-17",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/NXFCKZEM41A/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "‘They’re not doing anything well’ - Ale Moreno on Manchester United's struggles | ESPN FC",
+      "videoId": "VS4_D4i-9JI",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-17",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/VS4_D4i-9JI/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026",
+      "videoId": "nk832jDMHfI",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-16",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/nk832jDMHfI/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Ounahi's Double Helps Morocco Ease Past Canada | 2026 World Cup Highlights",
+      "videoId": "azH5iOfp_qE",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-16",
+      "category": "Highlights",
+      "team": [
+        "Morocco",
+        "Canada"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/azH5iOfp_qE/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "OUTRAGEOUS SAVE BY MENDY",
+      "videoId": "vhqxrAO5XY8",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-16",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/vhqxrAO5XY8/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "France Flip The Script On Senegal | 2026 World Cup Highlights",
+      "videoId": "0GpJUjxA6EI",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-16",
+      "category": "Highlights",
+      "team": [
+        "France",
+        "Senegal"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/0GpJUjxA6EI/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Lamine Yamal's FIRST World Cup Goal",
+      "videoId": "anQaRrnHJ_w",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-16",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/anQaRrnHJ_w/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Ali Owan Scores Jordan's FIRST World Cup Goal",
+      "videoId": "GBbkrHssEZs",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-15",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/GBbkrHssEZs/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    }
+  ]
 }
