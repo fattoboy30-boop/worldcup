@@ -1,11 +1,59 @@
 {
-  "lastUpdated": "2026-12-20T10:38:34.214Z",
+  "lastUpdated": "2026-12-20T15:59:06.558Z",
   "featured": {
-    "match": "JtUvSw-fEtM",
-    "highlight": "JtUvSw-fEtM",
-    "interview": "JtUvSw-fEtM"
+    "match": "xPISfyY4uEU",
+    "highlight": "xPISfyY4uEU",
+    "interview": "xPISfyY4uEU"
   },
   "videos": [
+    {
+      "title": "Saelemakers With Belgium's Fifth!",
+      "videoId": "xPISfyY4uEU",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-20",
+      "category": "Highlights",
+      "team": [
+        "Belgium"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/xPISfyY4uEU/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Best Strike Showings From Group G | Belgium, Egypt, Iran, New Zealand | 2026 World Cup",
+      "videoId": "Iwwo6s7Vl94",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-20",
+      "category": "Highlights",
+      "team": [
+        "Belgium",
+        "Iran",
+        "Egypt"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/Iwwo6s7Vl94/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Tom Hiddleston was born to talk football and Avengers ⚽🍿",
+      "videoId": "hXwff0WhEGU",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-20",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/hXwff0WhEGU/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "Double Trouble From Messi",
       "videoId": "JtUvSw-fEtM",
@@ -352,20 +400,6 @@
       "fixtureTeams": null
     },
     {
-      "title": "Fallout from Endrick's comments about wanting to leave Real Madrid for more minutes | ESPN FC",
-      "videoId": "R_KWvvfDHaA",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-18",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/R_KWvvfDHaA/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
       "title": "Haaland Keeps Norway's World Cup Dream Alive | Brazil v Norwayl | 2026 World Cup Highlights",
       "videoId": "V9hPkzZz8uY",
       "channel": "FIFA",
@@ -423,37 +457,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/vhqxrAO5XY8/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "France Flip The Script On Senegal | 2026 World Cup Highlights",
-      "videoId": "0GpJUjxA6EI",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-16",
-      "category": "Highlights",
-      "team": [
-        "France",
-        "Senegal"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/0GpJUjxA6EI/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Lamine Yamal's FIRST World Cup Goal",
-      "videoId": "anQaRrnHJ_w",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-16",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/anQaRrnHJ_w/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
