@@ -1,11 +1,42 @@
 {
-  "lastUpdated": "2026-12-22T18:56:29.216Z",
+  "lastUpdated": "2026-12-22T23:45:03.226Z",
   "featured": {
-    "match": "dIROTE7vOF8",
-    "highlight": "dIROTE7vOF8",
-    "interview": "dIROTE7vOF8"
+    "match": "dMj-FaS8qWY",
+    "highlight": "dMj-FaS8qWY",
+    "interview": "WwNRto9wEVc"
   },
   "videos": [
+    {
+      "title": "Morocco Hold Their Nerve v Netherlands | 2026 World Cup Highlights",
+      "videoId": "dMj-FaS8qWY",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-22",
+      "category": "Highlights",
+      "team": [
+        "Netherlands",
+        "Morocco"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/dMj-FaS8qWY/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Incredible From Iliman Ndiaye!",
+      "videoId": "WwNRto9wEVc",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-22",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/WwNRto9wEVc/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "GAMING + ESPORTS exhibition at the FIFA Museum in Zurich",
       "videoId": "dIROTE7vOF8",
@@ -49,6 +80,62 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/dxslTeVpms8/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Does Theo still believe that Real Madrid will finish 8th if they played in PL? | ESPN FC Extra Time",
+      "videoId": "L9CDVp9fyYk",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-22",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/L9CDVp9fyYk/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Endrick's plea to leave Real Madrid DENIED by Mourinho 👀 + What's next for Vini Jr.? | ESPN FC",
+      "videoId": "fFLczQ-Zv8Y",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-22",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/fFLczQ-Zv8Y/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "'Cole Palmer has to wake up!’ - Frank Leboeuf sounds off on Chelsea's struggles 🗣️ | ESPN FC",
+      "videoId": "K3Y1oHkdt80",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-22",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/K3Y1oHkdt80/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Is Mikel Arteta to blame for Arsenal’s inconsistent form this season? | ESPN FC",
+      "videoId": "vFSCL9lC8O0",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-22",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/vFSCL9lC8O0/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
@@ -203,62 +290,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/zFThv-la8TA/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Athletic Club vs. Real Betis | LALIGA Highlights | ESPN FC",
-      "videoId": "_y8kJWqm-ak",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-21",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/_y8kJWqm-ak/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Chelsea drop to 10th in the Premier League after 2-0 defeat to Aston Villa | ESPN FC",
-      "videoId": "7LReCSrM304",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-21",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/7LReCSrM304/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Messi and Tevez’s chat before his farewell match 🇦🇷💙 (via adiosapacheoficial/IG_)",
-      "videoId": "4qEDqa5rHXo",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-21",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/4qEDqa5rHXo/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Messi and Tevez couldn't stop smiling on the ref cam 😂❤️",
-      "videoId": "cE6WajC_lJU",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-21",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/cE6WajC_lJU/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
@@ -420,41 +451,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/g4R49ARBm3Q/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "A Day in the Life of Moara Miranda | FIFA Women's World Cup Brazil 2027™",
-      "videoId": "uExhaU_wh7U",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-18",
-      "category": "Highlights",
-      "team": [
-        "Brazil",
-        "Iran"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/uExhaU_wh7U/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Group H Know How To Score Great Goals | Spain, Cabo Verde, Uruguay, Saudi Arabia | 2026 World Cup",
-      "videoId": "8tgchfCf0UU",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-18",
-      "category": "Highlights",
-      "team": [
-        "Spain",
-        "Uruguay",
-        "Saudi Arabia"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/8tgchfCf0UU/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
