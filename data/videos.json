@@ -1,11 +1,42 @@
 {
-  "lastUpdated": "2026-12-25T17:11:40.931Z",
+  "lastUpdated": "2026-12-25T22:36:22.519Z",
   "featured": {
-    "match": "_OYqfGeBo-s",
-    "highlight": "_OYqfGeBo-s",
-    "interview": "MOmyk__3GG8"
+    "match": "MIDndMct62I",
+    "highlight": "MIDndMct62I",
+    "interview": "pdWPro6ofFo"
   },
   "videos": [
+    {
+      "title": "60 Seconds Of Chaos | Mexico 2 - 3 England | 2026 World Cup",
+      "videoId": "MIDndMct62I",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [
+        "England",
+        "Mexico"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/MIDndMct62I/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Cabo Verde's Reaction To Knockout Qualification",
+      "videoId": "pdWPro6ofFo",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-25",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/pdWPro6ofFo/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "France's Fantastic Goals From Range",
       "videoId": "_OYqfGeBo-s",
@@ -49,6 +80,34 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/vGrvCCindeg/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "'26 YEAR IN REVIEW: End of Messi & Ronaldo's international careers, PSG's dominance & more | ESPN FC",
+      "videoId": "a08_ewgodo8",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/a08_ewgodo8/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Biggest takeaways from 2026 👀 Man United bottom of the EPL, Man City charges & more | ESPN FC",
+      "videoId": "zj5oog2JKv4",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/zj5oog2JKv4/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
@@ -384,34 +443,6 @@
       "fixtureTeams": null
     },
     {
-      "title": "If both Man City & Man United are relegated, who gets back in the PL first? | ESPN FC Extra Time",
-      "videoId": "odWBv_G7V74",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-23",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/odWBv_G7V74/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Could Rio Ngumoha leave Liverpool for FC Bayern?  | ESPN FC",
-      "videoId": "oQllXgVGcQg",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-23",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/oQllXgVGcQg/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
       "title": "Morocco Hold Their Nerve v Netherlands | 2026 World Cup Highlights",
       "videoId": "dMj-FaS8qWY",
       "channel": "FIFA",
@@ -424,34 +455,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/dMj-FaS8qWY/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Incredible From Iliman Ndiaye!",
-      "videoId": "WwNRto9wEVc",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-22",
-      "category": "Viral",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/WwNRto9wEVc/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "GAMING + ESPORTS exhibition at the FIFA Museum in Zurich",
-      "videoId": "dIROTE7vOF8",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-22",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/dIROTE7vOF8/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
