@@ -1,11 +1,28 @@
 {
-  "lastUpdated": "2026-12-24T21:08:18.733Z",
+  "lastUpdated": "2026-12-25T02:14:31.598Z",
   "featured": {
-    "match": "h5V7jkv43DQ",
-    "highlight": "h5V7jkv43DQ",
+    "match": "DODJTkU5xjk",
+    "highlight": "DODJTkU5xjk",
     "interview": "m3EYTjh0CvA"
   },
   "videos": [
+    {
+      "title": "Belgium Cruise Into the Quarter-Finals! | USA v Belgium | 2026 World Cup",
+      "videoId": "DODJTkU5xjk",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-24",
+      "category": "Highlights",
+      "team": [
+        "Belgium",
+        "USA"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/DODJTkU5xjk/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "Ashour Fires Egypt Into Early Lead",
       "videoId": "h5V7jkv43DQ",
@@ -85,7 +102,7 @@
       "fixtureTeams": null
     },
     {
-      "title": "Vinicius Junior linked with Arsenal 👀 Does he fit Arteta’s style of play? | ESPN FC",
+      "title": "‘This would be perfect for Arsenal’ 👀 Stevie on the possibility of Vini Jr. going on loan | ESPN FC",
       "videoId": "NjKMuyujcp0",
       "channel": "ESPN FC",
       "publishedAt": "2026-12-24",
@@ -435,23 +452,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/LkkeFqHQb2Y/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Switzerland Stay Calm v Colombia And Win On Penalties | 2026 World Cup Highlights",
-      "videoId": "jBX-KFxm6n4",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-20",
-      "category": "Highlights",
-      "team": [
-        "Colombia",
-        "Switzerland"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/jBX-KFxm6n4/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
