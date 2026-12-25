@@ -1,11 +1,44 @@
 {
-  "lastUpdated": "2026-12-25T09:59:55.722Z",
+  "lastUpdated": "2026-12-25T17:11:40.931Z",
   "featured": {
-    "match": "vGrvCCindeg",
-    "highlight": "vGrvCCindeg",
-    "interview": "m3EYTjh0CvA"
+    "match": "_OYqfGeBo-s",
+    "highlight": "_OYqfGeBo-s",
+    "interview": "MOmyk__3GG8"
   },
   "videos": [
+    {
+      "title": "France's Fantastic Goals From Range",
+      "videoId": "_OYqfGeBo-s",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [
+        "France"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/_OYqfGeBo-s/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Argentina Complete The Ultimate Comeback v Egypt | 2026 World Cup Highlights",
+      "videoId": "TEDK5snXqt8",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [
+        "Argentina",
+        "Egypt"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/TEDK5snXqt8/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "Yirenkyi's Late Winner v Panama",
       "videoId": "vGrvCCindeg",
@@ -16,6 +49,62 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/vGrvCCindeg/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Debating if Barcelona could WIN the Premier League this season? 🏆🎄 | ESPN FC Extra Time",
+      "videoId": "wJv93p163fI",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/wJv93p163fI/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Nedum Onuoha’s HONEST REACTION to the state of Manchester City | ESPN FC",
+      "videoId": "MOmyk__3GG8",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-25",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/MOmyk__3GG8/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Manchester United SIT BOTTOM: Relegation battle is … real?! | ESPN FC",
+      "videoId": "4RF5OjLv45Q",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/4RF5OjLv45Q/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "WORLD CUP SUPERCUT 🏆 Reviewing 2026 FIFA World Cup | ESPN FC",
+      "videoId": "uR8E5WWvGcE",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/uR8E5WWvGcE/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
@@ -323,48 +412,6 @@
       "fixtureTeams": null
     },
     {
-      "title": "Man United fans planning another protest before Sunday’s match 👀 + January transfer window | ESPN FC",
-      "videoId": "WxiOOTS8Xdw",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-23",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/WxiOOTS8Xdw/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "A for effort 😭 (via @realmadrid/IG)",
-      "videoId": "Ei-IYZqQ7_8",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-23",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/Ei-IYZqQ7_8/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Ousmane Dembele getting some love outside Villa park 🤣 (via @mz.paid/TT)",
-      "videoId": "Qn2MYnTpcsI",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-23",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/Qn2MYnTpcsI/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
       "title": "Morocco Hold Their Nerve v Netherlands | 2026 World Cup Highlights",
       "videoId": "dMj-FaS8qWY",
       "channel": "FIFA",
@@ -405,53 +452,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/dIROTE7vOF8/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "The Best Goals From Group K | Colombia, Portugal, Congo DR, Uzbekistan | 2026 World Cup",
-      "videoId": "erftUsAGgDM",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-22",
-      "category": "Highlights",
-      "team": [
-        "Portugal",
-        "Colombia"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/erftUsAGgDM/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Haaland and Norway Kick Off Their Campaign In Style | Iraq v Norway | 2026 World Cup Highlights",
-      "videoId": "dxslTeVpms8",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-22",
-      "category": "Highlights",
-      "team": [
-        "Norway"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/dxslTeVpms8/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Should Real Madrid SELL Vini Jr.? 😳 + Arsenal and Chelsea outlooks | ESPN FC",
-      "videoId": "lxEc_TQ8Fks",
-      "channel": "ESPN FC",
-      "publishedAt": "2026-12-22",
-      "category": "Highlights",
-      "team": [],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/lxEc_TQ8Fks/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
