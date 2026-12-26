@@ -1,9 +1,462 @@
 {
-  "lastUpdated": "2026-12-26T02:48:09.700Z",
+  "lastUpdated": "2026-12-26T09:32:47.598Z",
   "featured": {
-    "match": "",
-    "highlight": "",
-    "interview": ""
+    "match": "hlLT2NKJTWM",
+    "highlight": "hlLT2NKJTWM",
+    "interview": "pdWPro6ofFo"
   },
-  "videos": []
+  "videos": [
+    {
+      "title": "Double Trouble From Haaland v Senegal",
+      "videoId": "hlLT2NKJTWM",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-26",
+      "category": "Highlights",
+      "team": [
+        "Senegal"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/hlLT2NKJTWM/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "60 Seconds Of Chaos | Mexico 2 - 3 England | 2026 World Cup",
+      "videoId": "MIDndMct62I",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [
+        "England",
+        "Mexico"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/MIDndMct62I/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Cabo Verde's Reaction To Knockout Qualification",
+      "videoId": "pdWPro6ofFo",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-25",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/pdWPro6ofFo/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "France's Fantastic Goals From Range",
+      "videoId": "_OYqfGeBo-s",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [
+        "France"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/_OYqfGeBo-s/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Argentina Complete The Ultimate Comeback v Egypt | 2026 World Cup Highlights",
+      "videoId": "TEDK5snXqt8",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [
+        "Argentina",
+        "Egypt"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/TEDK5snXqt8/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Yirenkyi's Late Winner v Panama",
+      "videoId": "vGrvCCindeg",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/vGrvCCindeg/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "'26 YEAR IN REVIEW: End of Messi & Ronaldo's international careers, PSG's dominance & more | ESPN FC",
+      "videoId": "a08_ewgodo8",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/a08_ewgodo8/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Biggest takeaways from 2026 👀 Man United bottom of the EPL, Man City charges & more | ESPN FC",
+      "videoId": "zj5oog2JKv4",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/zj5oog2JKv4/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Debating if Barcelona could WIN the Premier League this season? 🏆🎄 | ESPN FC Extra Time",
+      "videoId": "wJv93p163fI",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/wJv93p163fI/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Nedum Onuoha’s HONEST REACTION to the state of Manchester City | ESPN FC",
+      "videoId": "MOmyk__3GG8",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-25",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/MOmyk__3GG8/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Manchester United SIT BOTTOM: Relegation battle is … real?! | ESPN FC",
+      "videoId": "4RF5OjLv45Q",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/4RF5OjLv45Q/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "WORLD CUP SUPERCUT 🏆 Reviewing 2026 FIFA World Cup | ESPN FC",
+      "videoId": "uR8E5WWvGcE",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/uR8E5WWvGcE/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Belgium Cruise Into the Quarter-Finals! | USA v Belgium | 2026 World Cup",
+      "videoId": "DODJTkU5xjk",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-24",
+      "category": "Highlights",
+      "team": [
+        "Belgium",
+        "USA"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/DODJTkU5xjk/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Ashour Fires Egypt Into Early Lead",
+      "videoId": "h5V7jkv43DQ",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-24",
+      "category": "Highlights",
+      "team": [
+        "Egypt"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/h5V7jkv43DQ/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Captain Kane To The Rescue | England v Congo DR | 2026 World Cup Highlights",
+      "videoId": "yvzUNURVMiU",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-24",
+      "category": "Highlights",
+      "team": [
+        "England"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/yvzUNURVMiU/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Fernandez Seals Argentina's Comeback!",
+      "videoId": "XhCQ9LVIwn0",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-24",
+      "category": "Highlights",
+      "team": [
+        "Argentina"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/XhCQ9LVIwn0/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "All The Goals From Jordan v Algeria | 2026 World Cup",
+      "videoId": "bKJaZOoaTlY",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-24",
+      "category": "Highlights",
+      "team": [
+        "Algeria"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/bKJaZOoaTlY/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Premier League weekend preview 🍿 + VAR controversies | ESPN FC",
+      "videoId": "0Ktwu5jWLwc",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-24",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/0Ktwu5jWLwc/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "‘This would be perfect for Arsenal’ 👀 Stevie on the possibility of Vini Jr. going on loan | ESPN FC",
+      "videoId": "NjKMuyujcp0",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-24",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/NjKMuyujcp0/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Where would Real Madrid finish in the Premier League? 👀 | ESPN FC Extra Time",
+      "videoId": "uHZVWPfkYao",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-24",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/uHZVWPfkYao/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Reaction to Senne Lammens calling Man United training ‘more collective’ under Pochettino | ESPN FC",
+      "videoId": "m3EYTjh0CvA",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-24",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/m3EYTjh0CvA/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "REACTION: Pro Ref chief says Gyokeres’ handball vs. Man City should have been a penalty | ESPN FC",
+      "videoId": "3gtbpinwR7g",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-24",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/3gtbpinwR7g/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "PREDICTIONS for Newcastle vs. Man City & Hull City vs. Liverpool 🍿 | ESPN FC",
+      "videoId": "JEwq2l9h1ZI",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-24",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/JEwq2l9h1ZI/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Martinelli In The Last Minute! | Brazil v Japan | 2026 World Cup Highlights",
+      "videoId": "6zGgxj2NVmg",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-23",
+      "category": "Highlights",
+      "team": [
+        "Brazil",
+        "Japan"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/6zGgxj2NVmg/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "All The Goals From The Croatia v England Semi Final",
+      "videoId": "_8kJ73qUk-E",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-23",
+      "category": "Highlights",
+      "team": [
+        "England",
+        "Croatia"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/_8kJ73qUk-E/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Lukaku Saves Belgium Against Egypt In 22 Seconds | 2026 World Cup HIGHLIGHTS",
+      "videoId": "1LR8Sx_cW84",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-23",
+      "category": "Highlights",
+      "team": [
+        "Belgium",
+        "Egypt"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/1LR8Sx_cW84/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "18-Year-Old Ibrahim Mbaye Fires Past France!",
+      "videoId": "M9H0UIvTTWE",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-23",
+      "category": "Highlights",
+      "team": [
+        "France"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/M9H0UIvTTWE/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "What to expect from Man United and Man City for the rest of the season | ESPN FC",
+      "videoId": "KtYof-pDwu8",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-23",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/KtYof-pDwu8/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Is Haaland the missing piece for this dominant Barcelona team? 👀 | ESPN FC",
+      "videoId": "FJp4MqmRFO4",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-23",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/FJp4MqmRFO4/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Nico O'Reilly commits to Man City despite relegation threat | ESPN FC",
+      "videoId": "aDydXNayG3c",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-23",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/aDydXNayG3c/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    }
+  ]
 }
