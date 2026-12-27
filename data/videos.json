@@ -1,11 +1,27 @@
 {
-  "lastUpdated": "2026-12-27T14:17:29.720Z",
+  "lastUpdated": "2026-12-27T19:29:05.275Z",
   "featured": {
-    "match": "5LVtzdXcPyE",
-    "highlight": "5LVtzdXcPyE",
+    "match": "DUhXLl8SR3A",
+    "highlight": "DUhXLl8SR3A",
     "interview": "pdWPro6ofFo"
   },
   "videos": [
+    {
+      "title": "Portugal Held To A Draw By Resilient Congo DR",
+      "videoId": "DUhXLl8SR3A",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-27",
+      "category": "Highlights",
+      "team": [
+        "Portugal"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/DUhXLl8SR3A/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
     {
       "title": "Four-midable Belgium Run Riot v USA",
       "videoId": "5LVtzdXcPyE",
@@ -381,22 +397,6 @@
       "duration": "N/A",
       "views": 0,
       "thumbnail": "https://img.youtube.com/vi/yvzUNURVMiU/mqdefault.jpg",
-      "matchday": null,
-      "stage": null,
-      "fixtureTeams": null
-    },
-    {
-      "title": "Fernandez Seals Argentina's Comeback!",
-      "videoId": "XhCQ9LVIwn0",
-      "channel": "FIFA",
-      "publishedAt": "2026-12-24",
-      "category": "Highlights",
-      "team": [
-        "Argentina"
-      ],
-      "duration": "N/A",
-      "views": 0,
-      "thumbnail": "https://img.youtube.com/vi/XhCQ9LVIwn0/mqdefault.jpg",
       "matchday": null,
       "stage": null,
       "fixtureTeams": null
