@@ -1,9 +1,462 @@
 {
-  "lastUpdated": "2026-12-28T05:25:13.787Z",
+  "lastUpdated": "2026-12-28T15:54:10.916Z",
   "featured": {
-    "match": "",
-    "highlight": "",
-    "interview": ""
+    "match": "jk5rcfDwS_w",
+    "highlight": "jk5rcfDwS_w",
+    "interview": "j7YNXuYRsWc"
   },
-  "videos": []
+  "videos": [
+    {
+      "title": "All Of France's Fine Finishes v Sweden",
+      "videoId": "jk5rcfDwS_w",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-28",
+      "category": "Highlights",
+      "team": [
+        "France",
+        "Sweden"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/jk5rcfDwS_w/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Super Sub Merino Saves Spain v Belgium | Quarter Finals | 2026 World Cup Highlights",
+      "videoId": "Vpsy6f5UTWI",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-28",
+      "category": "Highlights",
+      "team": [
+        "Spain",
+        "Belgium"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/Vpsy6f5UTWI/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Silky Feet From Switzerland",
+      "videoId": "O6A8ZSk9myk",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-28",
+      "category": "Highlights",
+      "team": [
+        "Switzerland"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/O6A8ZSk9myk/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Jordan's First Ever World Cup Goal!",
+      "videoId": "iwVFulBmx3E",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-28",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/iwVFulBmx3E/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Magic Mexico | The Hosts Breeze Past Ecuador The Round of 16 | 2026 World Cup Highlights",
+      "videoId": "ghWY7xeYO74",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-28",
+      "category": "Highlights",
+      "team": [
+        "Mexico",
+        "Ecuador"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/ghWY7xeYO74/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Portugal Held To A Draw By Resilient Congo DR",
+      "videoId": "DUhXLl8SR3A",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-27",
+      "category": "Highlights",
+      "team": [
+        "Portugal"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/DUhXLl8SR3A/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Four-midable Belgium Run Riot v USA",
+      "videoId": "5LVtzdXcPyE",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-27",
+      "category": "Highlights",
+      "team": [
+        "Belgium",
+        "USA"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/5LVtzdXcPyE/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Man United out of relegation zone, Arsenal drop points & Chelsea’s big win | ESPN FC",
+      "videoId": "oTWyXc90f4A",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-27",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/oTWyXc90f4A/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Is football BROKEN if Arsenal win the Premier League again? | ESPN FC",
+      "videoId": "Hf6NnIo6DQU",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-27",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/Hf6NnIo6DQU/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Should Man City drop Donnarumma from the starting XI? | ESPN FC",
+      "videoId": "flFJUU_ez0Y",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-27",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/flFJUU_ez0Y/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "'Common sense is just not used in this scenario' - Don on ref sidelining Joe Gomez ✍️ | ESPN FC",
+      "videoId": "1HrGIPImFNo",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-27",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/1HrGIPImFNo/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "‘He’s everything you want Isak to be’ 👀 Don on Joao Pedro’s hat trick in Chelsea’s win | ESPN FC",
+      "videoId": "j7YNXuYRsWc",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-27",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/j7YNXuYRsWc/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "'There's a lot from Manchester United to be really happy about' - Shaka Hislop 👏  | ESPN FC",
+      "videoId": "RVgIRuviAAo",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-27",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/RVgIRuviAAo/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "‘Frustrating to watch’ 😳 Reaction to Arsenal’s 1-1 draw vs. Crystal Palace | ESPN FC",
+      "videoId": "HtTZyZ3fojk",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-27",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/HtTZyZ3fojk/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Three Fantastic Finishes From Morocco!",
+      "videoId": "R3t6P1Zap94",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-26",
+      "category": "Highlights",
+      "team": [
+        "Morocco"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/R3t6P1Zap94/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Historic 150th Goal! | Paraguay v France | 2026 World Cup Highlights",
+      "videoId": "mPahX24inaQ",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-26",
+      "category": "Highlights",
+      "team": [
+        "France",
+        "Paraguay"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/mPahX24inaQ/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Stunners Scored in Group L | England, Croatia, Ghana, Panama | 2026 World Cup",
+      "videoId": "JsxuicYeoYs",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-26",
+      "category": "Highlights",
+      "team": [
+        "England",
+        "Croatia",
+        "Ghana"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/JsxuicYeoYs/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Pure Power From Papa Gueye",
+      "videoId": "knlDrYtVfss",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-26",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/knlDrYtVfss/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Double Trouble From Haaland v Senegal",
+      "videoId": "hlLT2NKJTWM",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-26",
+      "category": "Highlights",
+      "team": [
+        "Senegal"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/hlLT2NKJTWM/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Will Vini Jr. really get moved or is it all just a smoke screen? 🤔 | ESPN FC",
+      "videoId": "27Gcbmw13mI",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-26",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/27Gcbmw13mI/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Would Donnarumma start for Trinidad and Tobago? | ESPN FC Extra Time",
+      "videoId": "Quyu8o1-Rgk",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-26",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/Quyu8o1-Rgk/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Is Manchester United's match vs. Nottingham Forest a MUST WIN?! 👀 | ESPN FC",
+      "videoId": "Q6CmjcEVVHY",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-26",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/Q6CmjcEVVHY/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "What to make of referee sidelining Joe Gomez moments before Hull City's equalizer ✍️ | ESPN FC",
+      "videoId": "nkInZFkn1Y0",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-26",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/nkInZFkn1Y0/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Can Man City make a race for the PL title? + Donnarumma's error woes 🤔 | ESPN FC",
+      "videoId": "COIq1psFeRs",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-26",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/COIq1psFeRs/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "60 Seconds Of Chaos | Mexico 2 - 3 England | 2026 World Cup",
+      "videoId": "MIDndMct62I",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [
+        "England",
+        "Mexico"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/MIDndMct62I/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Cabo Verde's Reaction To Knockout Qualification",
+      "videoId": "pdWPro6ofFo",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-25",
+      "category": "Viral",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/pdWPro6ofFo/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "France's Fantastic Goals From Range",
+      "videoId": "_OYqfGeBo-s",
+      "channel": "FIFA",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [
+        "France"
+      ],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/_OYqfGeBo-s/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "'26 YEAR IN REVIEW: End of Messi & Ronaldo's international careers, PSG's dominance & more | ESPN FC",
+      "videoId": "a08_ewgodo8",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/a08_ewgodo8/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Biggest takeaways from 2026 👀 Man United bottom of the EPL, Man City charges & more | ESPN FC",
+      "videoId": "zj5oog2JKv4",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/zj5oog2JKv4/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    },
+    {
+      "title": "Debating if Barcelona could WIN the Premier League this season? 🏆🎄 | ESPN FC Extra Time",
+      "videoId": "wJv93p163fI",
+      "channel": "ESPN FC",
+      "publishedAt": "2026-12-25",
+      "category": "Highlights",
+      "team": [],
+      "duration": "N/A",
+      "views": 0,
+      "thumbnail": "https://img.youtube.com/vi/wJv93p163fI/mqdefault.jpg",
+      "matchday": null,
+      "stage": null,
+      "fixtureTeams": null
+    }
+  ]
 }
