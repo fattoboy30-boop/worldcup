@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-30T21:51:44.089Z",
-  "totalArticles": 47045,
+  "lastUpdated": "2026-12-31T05:26:10.680Z",
+  "totalArticles": 47057,
   "articles": [
+    {
+      "title": "Brentford get back to winning ways after beating Coventry",
+      "source": "BBC Sport",
+      "date": "2026-12-30",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&amp;at_campaign=rss",
+      "category": "results",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2a7/live/accb7190-049c-11f2-857b-116d6e26972c.jpg",
+      "description": "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League."
+    },
+    {
+      "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+      "source": "BBC Sport",
+      "date": "2026-12-30",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&amp;at_campaign=rss",
+      "category": "squad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e81f/live/12a85290-04a6-11f2-857b-116d6e26972c.jpg",
+      "description": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\"."
+    },
     {
       "title": "How a South African teenager ended up playing with England's 1966 winners",
       "source": "BBC Sport",
@@ -30,15 +48,6 @@
       "description": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs."
     },
     {
-      "title": "Fifa said NI players needed British passport in 2006",
-      "source": "BBC Sport",
-      "date": "2026-12-30",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo?at_medium=RSS&amp;at_campaign=rss",
-      "category": "general",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97ce/live/5e56fdc0-0390-11f2-961e-b970dd85c568.jpg",
-      "description": "Fifa, world football's governing body, told the Irish Football Association that only players with a British passport could play for Northern Ireland in 2006."
-    },
-    {
       "title": "Manager ins and outs - 2026-27",
       "source": "BBC Sport",
       "date": "2026-12-30",
@@ -48,22 +57,76 @@
       "description": "BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League."
     },
     {
-      "title": "Aston Villa v Liverpool: Premier League – live",
+      "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
       "source": "The Guardian",
       "date": "2026-12-30",
-      "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
+      "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
       "category": "results",
       "thumbnail": "",
-      "description": "<p>⚽️ Premier League updates from Villa Park | <a href=\"https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live\">Clockwatch</a><br>⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www."
+      "description": "<p>On the opening day of last season, Federico Chiesa popped up to restore Liverpool’s lead over Bournemouth with only a couple of minutes of normal time remaining. <a href=\"https://www.theguardian.com/football/2025/aug/15/liverpool-bournemouth-premier-league-match-report\">Liverpool won 4-2 that Aug"
     },
     {
-      "title": "Manchester United 2-0 Sunderland, Fulham 1-2 Arsenal, and more: Premier League – live",
+      "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
       "source": "The Guardian",
       "date": "2026-12-30",
-      "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
       "category": "results",
       "thumbnail": "",
-      "description": "<p>⚽️ Premier League match updates | <a href=\"https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates\">Aston Villa v Liverpool</a><br>⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/"
+      "description": "<p>Manchester United are up to 15th after registering a second consecutive league win for the first time this season. Their hero again was Marcus Rashford who, after striking on Sunday in the <a href=\"https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league"
+    },
+    {
+      "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
+      "source": "The Guardian",
+      "date": "2026-12-30",
+      "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
+      "category": "general",
+      "thumbnail": "",
+      "description": "<p>The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things seem immutably fixed. Death. April tax demands. And Arsenal somehow still six points clear in this slow bicycle race of a Premier League season.</p><p>In many ways this 2-1 defeat of Fulham was"
+    },
+    {
+      "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
+      "source": "The Guardian",
+      "date": "2026-12-30",
+      "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+      "category": "results",
+      "thumbnail": "",
+      "description": "<p>Two years ago to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they will end 2026 bottom of the Premier League.</p><p>Ten days – and two league matches "
+    },
+    {
+      "title": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
+      "source": "The Guardian",
+      "date": "2026-12-30",
+      "url": "https://www.theguardian.com/football/2026/dec/30/newcastle-united-nottingham-forest-premier-league-match-report",
+      "category": "squad",
+      "thumbnail": "",
+      "description": "<p>Weather reports warned of impending snow and ice in the north-east but Newcastle remained oblivious to the threat posed by Nottingham Forest until it was far too late.</p><p>Leading after two first-half goals from the impressive Harvey Barnes, too many home players permitted their minds to wander"
+    },
+    {
+      "title": "Scottish Premiership: Rangers ease to victory after Dundee keeper’s bizarre red card",
+      "source": "The Guardian",
+      "date": "2026-12-30",
+      "url": "https://www.theguardian.com/football/2026/dec/30/scottish-premiership-rangers-dundee-camilo-duran-celtic-aberdeen-motherwell-hibernian-st-mirren",
+      "category": "results",
+      "thumbnail": "",
+      "description": "<ul><li><p>Leaders win 3-0 at Ibrox after Owen Goodman sent off</p></li><li><p>Durán double helps Celtic edge out Dundee United</p></li></ul><p>Relentless <strong>Rangers</strong> warmed up for Sunday’s top-of-the-table clash with Celtic by sweeping aside 10-man <strong>Dundee</strong> 3-0 at Ibrox."
+    },
+    {
+      "title": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
+      "source": "The Guardian",
+      "date": "2026-12-30",
+      "url": "https://www.theguardian.com/football/2026/dec/30/crystal-palace-bournemouth-premier-league-match-report",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>Just when Thomas Frank thought Crystal Palace were starting to find their groove, a damaging defeat by a resurgent Bournemouth sucked the wind out of their sails.</p><p>Marco Rose’s side were good value for their first victory in eight matches in all competitions after missing a hatful of chances"
+    },
+    {
+      "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+      "source": "The Guardian",
+      "date": "2026-12-30",
+      "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+      "category": "general",
+      "thumbnail": "",
+      "description": "<p>Frank Lampard bemoaned the inhumanity of VAR after two tough decisions went against his Coventry side as Igor Thiago helped Brentford to continue their surge towards European qualification.</p><p>The Coventry manager was aghast that Matt Grimes was adjudged to have thrown Kevin Schade to the grou"
     },
     {
       "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
@@ -73,33 +136,6 @@
       "category": "transfers",
       "thumbnail": "",
       "description": "<p>A winger with 20 goal involvements this season and Feyenoord’s youngest captain feature on our list</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues\">Men’s transfer window: all the deal"
-    },
-    {
-      "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
-      "source": "The Guardian",
-      "date": "2026-12-30",
-      "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<ul><li><p>Former Arsenal midfielder joins from Oxford United</p></li><li><p>Championship club without a win since 31 October</p></li></ul><p>Aaron Ramsey has been tasked with preserving Bristol City’s Championship status after being appointed their head coach on a three-and-a-half-year contract. Hi"
-    },
-    {
-      "title": "Aldershot Town sack player after second red card in a month for wild tackles",
-      "source": "The Guardian",
-      "date": "2026-12-30",
-      "url": "https://www.theguardian.com/football/2026/dec/30/aldershot-town-sack-tyrese-dyce-second-red-card-in-month",
-      "category": "venues",
-      "thumbnail": "",
-      "description": "<ul><li><p>Tyrese Dyce’s lunge led to a brawl against Worthing</p></li><li><p>Defender also dismissed in game with Forest Green</p></li></ul><p>Aldershot Town have sacked their defender Tyrese Dyce after two straight red cards this month, one of which sparked a touchline brawl against National Leagu"
-    },
-    {
-      "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
-      "source": "The Guardian",
-      "date": "2026-12-30",
-      "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
-      "category": "breaking",
-      "thumbnail": "",
-      "description": "<ul><li><p>25-year-old dies with infant son, mother and nanny</p></li><li><p>Diógenes had emerged as Santos’s starting goalkeeper</p></li></ul><p>The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The accid"
     },
     {
       "title": "The birth of Match of the Day: how the BBC’s gamechanger bred an audience of armchair fans",
@@ -118,6 +154,33 @@
       "category": "transfers",
       "thumbnail": "",
       "description": "<p>The chemist turned soccer official had an eventful year, headlined by her work at the men’s World Cup in North America. Now on a break as she expects her first child, she reflects on a career spent breaking barriers</p><p>Much of Kathryn Nesbitt’s officiating career has required blazing new trail"
+    },
+    {
+      "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
+      "source": "The Guardian",
+      "date": "2026-12-30",
+      "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
+      "category": "breaking",
+      "thumbnail": "",
+      "description": "<ul><li><p>25-year-old dies with infant son, mother and nanny</p></li><li><p>Diógenes had emerged as Santos’s starting goalkeeper</p></li></ul><p>The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The accid"
+    },
+    {
+      "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+      "source": "The Guardian",
+      "date": "2026-12-30",
+      "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<ul><li><p>Former Arsenal midfielder joins from Oxford United</p></li><li><p>Championship club without a win since 31 October</p></li></ul><p>Aaron Ramsey has been tasked with preserving Bristol City’s Championship status after being appointed their head coach on a three-and-a-half-year contract. Hi"
+    },
+    {
+      "title": "Aldershot Town sack player after second red card in a month for wild tackles",
+      "source": "The Guardian",
+      "date": "2026-12-30",
+      "url": "https://www.theguardian.com/football/2026/dec/30/aldershot-town-sack-tyrese-dyce-second-red-card-in-month",
+      "category": "venues",
+      "thumbnail": "",
+      "description": "<ul><li><p>Tyrese Dyce’s lunge led to a brawl against Worthing</p></li><li><p>Defender also dismissed in game with Forest Green</p></li></ul><p>Aldershot Town have sacked their defender Tyrese Dyce after two straight red cards this month, one of which sparked a touchline brawl against National Leagu"
     },
     {
       "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
@@ -147,6 +210,24 @@
       "description": "Gary Anderson stormed into his 11th PDC World Darts Championship quarter-final with an emphatic 4-0 victory over Daryl Gurney on Wednesday."
     },
     {
+      "title": "Humphries cruises into Worlds quarter-finals as Joyce survives Chisnall fightback",
+      "source": "Sky Sports",
+      "date": "2026-12-30",
+      "url": "https://www.skysports.com/darts/news/12040/13628630/world-darts-championship-luke-humphries-cruises-through-to-quarter-finals-as-ryan-joyce-holds-off-epic-dave-chisnall-comeback",
+      "category": "general",
+      "thumbnail": "https://e0.365dm.com/26/12/1920x1080/skysports-luke-humphries-darts_7444804.jpg?20261230222454",
+      "description": "Luke Humphries kept his bid for a second World Darts Championship title on track with a 4-1 victory over Jermaine Wattimena, booking his place in the quarter-finals where he will face Andrew Gilding."
+    },
+    {
+      "title": "Papers: Arsenal encouraged by Leipzig to wait until summer for Nusa",
+      "source": "Sky Sports",
+      "date": "2026-12-30",
+      "url": "https://www.skysports.com/football/news/12040/13628797/arsenal-encouraged-by-rb-leipzig-to-wait-until-summer-transfer-window-for-antonio-nusa-paper-talk",
+      "category": "transfers",
+      "thumbnail": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "description": "The top stories and transfer rumours from Thursday's newspapers..."
+    },
+    {
       "title": "Loughnane breaks record for most winners in a calendar year",
       "source": "Sky Sports",
       "date": "2026-12-30",
@@ -163,6 +244,510 @@
       "category": "general",
       "thumbnail": "https://e0.365dm.com/26/12/1920x1080/skysports-anderson-gurney_7444495.jpg?20261230164635",
       "description": "Highlights of the fourth round match between Gary Anderson and Daryl Gurney at the World Darts Championship."
+    },
+    {
+      "title": "The Welshman trying to improve world's second-worst team",
+      "source": "BBC Sport",
+      "date": "2026-12-29",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&amp;at_campaign=rss",
+      "category": "squad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c45/live/e30bee70-e8e9-11f1-8808-1d4222955d7e.jpg",
+      "description": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla."
+    },
+    {
+      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+      "source": "BBC Sport",
+      "date": "2026-12-29",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&amp;at_campaign=rss",
+      "category": "transfers",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7565/live/354d9440-02cb-11f2-abcf-c1c05d62fe1b.jpg",
+      "description": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows."
+    },
+    {
+      "title": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+      "source": "The Guardian",
+      "date": "2026-12-29",
+      "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+      "category": "venues",
+      "thumbnail": "",
+      "description": "<p>The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden</p><p>The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debu"
+    },
+    {
+      "title": "David Squires on … football’s memorable moments and notable people from 2026",
+      "source": "The Guardian",
+      "date": "2026-12-29",
+      "url": "https://www.theguardian.com/football/picture/2026/dec/29/david-squires-on-footballs-memorable-moments-and-notable-people-from-2026",
+      "category": "general",
+      "thumbnail": "",
+      "description": "<p>Our cartoonist wraps up another year with a unique recap of the game’s key players and big stories</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires\"><strong>Buy a copy of a cartoon in our Print Shop</strong></a></p></li><li><p><a href=\"https://guardianbookshop.com/ch"
+    },
+    {
+      "title": "'Player farming' and loyalty bonuses - inside football's loan market",
+      "source": "BBC Sport",
+      "date": "2026-12-28",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&amp;at_campaign=rss",
+      "category": "general",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfd7/live/6011ae90-ff89-11f1-9fa0-6d7365de9e4a.jpg",
+      "description": "Loans have become big business for clubs in the Premier League."
+    },
+    {
+      "title": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
+      "source": "The Guardian",
+      "date": "2026-12-28",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>All the latest Premier League, La Liga, Bundesliga, Ligue 1 and Serie A deals and a club-by-club guide</p> <a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues\">Continue reading...</a>"
+    },
+    {
+      "title": "Women’s transfer window January 2027: all deals from world’s top six leagues",
+      "source": "The Guardian",
+      "date": "2026-12-28",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>Every deal in the NWSL, WSL, Liga F, Frauen-Bundesliga, Première Ligue and Serie A Femminile as well as a club-by-club guide</p> <a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues\">Continue reading...<"
+    },
+    {
+      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
+      "source": "The Guardian",
+      "date": "2026-12-28",
+      "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
+      "category": "results",
+      "thumbnail": "",
+      "description": "<p>In 2013 a tiny newspaper advert set the then-unemployed coach on the path that culminated in glory at the 2026 World Cup</p><p>On a cold, bright morning at the end of the best year of their lives, Luis de la Fuente strolls across the grass, past the six kilos of gold brought back from America and"
+    },
+    {
+      "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
+      "source": "The Guardian",
+      "date": "2026-12-28",
+      "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+      "category": "venues",
+      "thumbnail": "",
+      "description": "<p>I treasure the memories and mementos (even the dead grass), and I have to believe a cadre of new soccer fans was created, but their impact on the game in this country is hard to see just yet</p><p>I know, logically, that the 2026 World Cup happened. Memories remain – of watching England v Mexico "
+    },
+    {
+      "title": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
+      "source": "The Guardian",
+      "date": "2026-12-28",
+      "url": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>Compelling storylines seem in short supply at the moment as the top flight lives in the shadow of the Manchester City case</p><ul><li><p><a href=\"https://ablink.editorial.theguardian.com/ss/c/u001.HesXJ57d0x1owJZ-aZPL3dMFWr92HeUFQk2v_wBSJ_UtgE-pwHb4UgXNOWZZo0YVxxwURJTh4pagIEz-e5iiLLvWgGrJSjzS9eI4"
+    },
+    {
+      "title": "Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo",
+      "source": "The Guardian",
+      "date": "2026-12-28",
+      "url": "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo",
+      "category": "general",
+      "thumbnail": "",
+      "description": "<p>Volleys that would make Paul Scholes weep, acrobatic bicycle kicks and the worst (or greatest?) own goals – here are the best from 2026</p><p>From World Cup wondergoals and Old Firm overhead kicks to Sunday league screamers, enjoy our selection of the year’s most extraordinary goals.</p> <a href="
+    },
+    {
+      "title": "Socceroos lose their man as timing of Tony Popovic’s exit heralds uncertain times for FA | Joey Lynch",
+      "source": "The Guardian",
+      "date": "2026-12-28",
+      "url": "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>The coach’s expected return to clubland has left FA needing to be decisive in its pursuit of a homegrown replacement</p><p>Throughout his coaching career, Tony Popovic has always kept his cards close to his chest. What goes on inside camp is sacrosanct, with outsiders kept at arm’s length. So whe"
+    },
+    {
+      "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
+      "source": "The Guardian",
+      "date": "2026-12-27",
+      "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
+      "category": "results",
+      "thumbnail": "",
+      "description": "<p>Fernandes and Rashford among those to show they are up for relegation battle in win against Nottingham Forest</p><p>When the pitchside announcer declares Old Trafford as “the Theatre of Dreams” there are many raised eyebrows considering the football Manchester United supporters have been subjecte"
+    },
+    {
+      "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
+      "source": "The Guardian",
+      "date": "2026-12-26",
+      "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
+      "category": "general",
+      "thumbnail": "",
+      "description": "<p>A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea</p><p>There has been an increasingly persistent gripe that no side in the Premier League is playing especially well. Only Hull had won their previous two games going into the wee"
+    },
+    {
+      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "source": "The Guardian",
+      "date": "2026-12-25",
+      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "category": "results",
+      "thumbnail": "",
+      "description": "<p>Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy</p><p>There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: <em>“C’est bleu, c’est blanc, ça mont et ça descend, c’est La"
+    },
+    {
+      "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+      "source": "The Guardian",
+      "date": "2026-12-25",
+      "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+      "category": "results",
+      "thumbnail": "",
+      "description": "<p> The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists</p><p><strong>Story so far </strong>Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consist"
+    },
+    {
+      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+      "source": "The Guardian",
+      "date": "2026-12-25",
+      "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off</p><p>On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” w"
+    },
+    {
+      "title": "The 100 best male footballers in the world 2026",
+      "source": "The Guardian",
+      "date": "2026-12-24",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+      "category": "results",
+      "thumbnail": "",
+      "description": "<p>Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.thegua"
+    },
+    {
+      "title": "Harry Kane and the gamble that paid off to make him the best in the world",
+      "source": "The Guardian",
+      "date": "2026-12-24",
+      "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+      "category": "results",
+      "thumbnail": "",
+      "description": "<p>Bayern Munich forward tops the Guardian’s list of the best male footballers in the world 2026 after another year of astonishing numbers and classy link-up play</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026\">Kane "
+    },
+    {
+      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+      "source": "The Guardian",
+      "date": "2026-12-24",
+      "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
+      "category": "venues",
+      "thumbnail": "",
+      "description": "<p>Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil</p><p>There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans"
+    },
+    {
+      "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
+      "source": "The Guardian",
+      "date": "2026-12-24",
+      "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
+      "category": "general",
+      "thumbnail": "",
+      "description": "<p>Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends</p><p>We’ve reached the time of year when individual awards are handed out. But not everyone <a href=\"https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-f"
+    },
+    {
+      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+      "source": "The Guardian",
+      "date": "2026-12-24",
+      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+      "category": "venues",
+      "thumbnail": "",
+      "description": "<p>Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’</p><p>The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were fo"
+    },
+    {
+      "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
+      "source": "The Guardian",
+      "date": "2026-12-23",
+      "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
+      "category": "squad",
+      "thumbnail": "",
+      "description": "<ul><li><p>Club was latest successor to Pelé’s NASL home</p></li><li><p>Seven clubs in USL have ceased operations this offseason</p></li></ul><p>For the third time in a half-century, a club carrying the name of the New York Cosmos is dead – for now, at least. This incarnation, led by owner and forme"
+    },
+    {
+      "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+      "source": "The Guardian",
+      "date": "2026-12-23",
+      "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>After missing out on Khadija Shaw Chelsea go back to their Australia forward six months after she left for Gotham FC</p><p>Sam Kerr has spent her career bamboozling defenders so they never knew where she would end up next. Now we all know how they feel. The Chelsea legend’s summer 2026 farewell a"
+    },
+    {
+      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+      "source": "BBC Sport",
+      "date": "2026-12-22",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&amp;at_campaign=rss",
+      "category": "results",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg",
+      "description": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?"
+    },
+    {
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "source": "BBC Sport",
+      "date": "2026-12-22",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss",
+      "category": "general",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
+      "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final."
+    },
+    {
+      "title": "Miles better? The running data that could help Premier League teams go the distance",
+      "source": "The Guardian",
+      "date": "2026-12-22",
+      "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+      "category": "results",
+      "thumbnail": "",
+      "description": "<p>Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents</p><p>There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a po"
+    },
+    {
+      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+      "source": "The Guardian",
+      "date": "2026-12-22",
+      "url": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league",
+      "category": "injuries",
+      "thumbnail": "",
+      "description": "<p>As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game</p><p>After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhaust"
+    },
+    {
+      "title": "Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly –  podcast",
+      "source": "The Guardian",
+      "date": "2026-12-22",
+      "url": "https://www.theguardian.com/football/audio/2026/dec/22/brilliant-barca-lazio-lead-bayern-fourth-football-weekly-podcast",
+      "category": "results",
+      "thumbnail": "",
+      "description": "<p><a href=\"https://bsky.app/profile/maxrushden.bsky.social\">Max Rushden</a> is joined by <a href=\"https://bsky.app/profile/nickybandini.bsky.social\">Nicky Bandini</a>, Mark Langdon, <a href=\"https://bsky.app/profile/paul-c-watson.bsky.social\">Paul Watson</a> and <a href=\"https://bsky.app/profile/si"
+    },
+    {
+      "title": "Manchester United and the reality of being bottom at Christmas",
+      "source": "The Guardian",
+      "date": "2026-12-21",
+      "url": "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>History tells us United’s position isn’t a guarantee of doom, but their final Premier League matches before the new year now feel even more important</p><ul><li><p><a href=\"https://ablink.editorial.theguardian.com/ss/c/u001.HesXJ57d0x1owJZ-aZPL3dMFWr92HeUFQk2v_wBSJ_UtgE-pwHb4UgXNOWZZo0YVxxwURJTh4"
+    },
+    {
+      "title": "Premier League: 10 talking points from the weekend’s action",
+      "source": "The Guardian",
+      "date": "2026-12-21",
+      "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
+      "category": "venues",
+      "thumbnail": "",
+      "description": "<p>Manchester United make life difficult for Arsenal, Gianluigi Donnarumma has a mare and Brighton eye title tilt</p><ul><li><p><a href=\"https://www.theguardian.com/football/premierleague/table\">Latest table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2"
+    },
+    {
+      "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
+      "source": "The Guardian",
+      "date": "2026-12-21",
+      "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>England forward scored her first WSL goal for Manchester City while London City goalkeeper was decisive again</p><p>“Mentality monsters” was the nickname given to Emma Hayes’s all-conquering Chelsea team over the many years she was in the Women’s Super League. Some of that aura started to dissipa"
+    },
+    {
+      "title": "The Football Daily Christmas Awards 2026",
+      "source": "The Guardian",
+      "date": "2026-12-17",
+      "url": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p><a href=\"https://www.theguardian.com/info/2016/jan/05/the-fiver-email-sign-up\"><strong>Give the one you love something special: a free Football Daily subscription. The gift that never starts giving</strong></a></p><p><strong>Welcome to the fifth Football Daily Christmas Awards.</strong> This is t"
+    },
+    {
+      "title": "For goals scored, what was the most Scrooge-like run of festive fixtures? | The Christmas Knowledge",
+      "source": "The Guardian",
+      "date": "2026-12-16",
+      "url": "https://www.theguardian.com/football/2026/dec/16/goals-scored-most-scrooge-like-run-of-festive-fixtures-christmas-knowledge",
+      "category": "results",
+      "thumbnail": "",
+      "description": "<p>Plus: which team has the most festive squad (names) and is Queen of the South the only football team mentioned in the Bible?</p><ul><li><p><a href=\"mailto:knowledge@theguardian.com\"><strong>Mail us</strong></a><strong> with all of your questions and answers</strong></p></li></ul><p><strong>“We al"
+    },
+    {
+      "title": "The 100 best female footballers in the world 2026",
+      "source": "The Guardian",
+      "date": "2026-12-11",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>Alexia Putellas has been voted the Guardian’s best female footballer of the year, closely followed by Khadija Shaw and Ewa Pajor</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/01/the-100-best-female-footballers-in-the-world-2025\">2025 list</a> | <a href=\"https"
+    },
+    {
+      "title": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
+      "source": "The Guardian",
+      "date": "2026-12-11",
+      "url": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
+      "category": "results",
+      "thumbnail": "",
+      "description": "<p>The London City Lionesses midfielder on a momentous year, capped by being voted the best female footballer in the world by the Guardian for a third time</p><p>Alexia Putellas has been voted <a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in"
+    },
+    {
+      "title": "When is the Women's World Cup draw and how does it work?",
+      "source": "BBC Sport",
+      "date": "2026-12-08",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go?at_medium=RSS&amp;at_campaign=rss",
+      "category": "results",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e2/live/cb0f1230-f17b-11f1-99a1-253766e7ad8b.jpg",
+      "description": "Our Ask Me Anything team tell you all you need to know ahead of the Women's World Cup draw."
+    },
+    {
+      "title": "How a football team rebuilt after 19 players died in plane crash",
+      "source": "BBC Sport",
+      "date": "2026-11-28",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&amp;at_campaign=rss",
+      "category": "squad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5321/live/168241f0-e98a-11f1-9d1c-4dcc8fcde666.jpg",
+      "description": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives."
+    },
+    {
+      "title": "Next Generation 2026: 60 of the best young talents in world football",
+      "source": "The Guardian",
+      "date": "2026-10-06",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/oct/06/next-generation-2026-60-of-the-best-young-talents-in-world-football",
+      "category": "general",
+      "thumbnail": "",
+      "description": "<p>From ‘the new Toni Kroos’ to the US’ next big hope, Cavan Sullivan, we select some of the most talented players born in 2009. Check the progress of our classes of <a href=\"https://www.theguardian.com/football/ng-interactive/2025/oct/14/next-generation-2025-60-of-the-best-young-talents-in-world-fo"
+    },
+    {
+      "title": "Next Generation 2026: 20 of the best talents at Premier League clubs",
+      "source": "The Guardian",
+      "date": "2026-10-05",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/oct/05/next-generation-2026-20-of-the-best-talents-at-premier-league-clubs",
+      "category": "general",
+      "thumbnail": "",
+      "description": "<p>We pick the best youngsters at each club born between 1 September 2009 and 31 August 2010, an age band known as first-year scholars. Check the progress of our classes of <a href=\"https://www.theguardian.com/football/ng-interactive/2025/oct/13/next-generation-2025-20-of-the-best-talents-at-premier"
+    },
+    {
+      "title": "The Unpromotables: Germany's league champions who can't go up",
+      "source": "BBC Sport",
+      "date": "2026-10-02",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmj4jr2vgx0ko?at_medium=RSS&amp;at_campaign=rss",
+      "category": "general",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d16/live/5df4b650-bcbf-11f1-810a-9579202680fa.jpg",
+      "description": "German football is grappling with a sum that doesn't add up - four promotion spots for five league champions."
+    },
+    {
+      "title": "The part-timers who won three Wembley finals in a row",
+      "source": "BBC Sport",
+      "date": "2026-09-30",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y4z21xelk4o?at_medium=RSS&amp;at_campaign=rss",
+      "category": "general",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d58b/live/3b41aaf0-bb16-11f1-bc1f-3f186ca4140c.jpg",
+      "description": "You probably knew Pep Guardiola's Manchester City won four League Cups on the bounce between 2018 and 2021 – but another side did the silverware hat-trick first."
+    },
+    {
+      "title": "Next Generation 2021: why slow and steady sometimes wins the race",
+      "source": "The Guardian",
+      "date": "2026-09-30",
+      "url": "https://www.theguardian.com/football/2026/sep/30/next-generation-2021-why-slow-and-steady-sometimes-wins-the-race",
+      "category": "results",
+      "thumbnail": "",
+      "description": "<p>Our NextGen picks from five years ago show that breaking through early does not guarantee longevity or future success</p><ul><li><p>Read the full updates on our class of 2021 <a href=\"https://www.theguardian.com/football/ng-interactive/2021/oct/07/next-generation-2021-60-of-the-best-young-talents"
+    },
+    {
+      "title": "Women’s transfer window summer 2026: all deals from world’s top six leagues",
+      "source": "The Guardian",
+      "date": "2026-09-22",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>Every deal in the NWSL, WSL, Liga F, Frauen-Bundesliga, Première Ligue and Serie A Femminile as well as a club-by-club guide</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2026/jun/08/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues\">Men’s trans"
+    },
+    {
+      "title": "73 goals from dropping deep - we ask Kane to break down how he did it",
+      "source": "BBC Sport",
+      "date": "2026-09-04",
+      "url": "https://www.bbc.co.uk/sport/articles/cx2z7rjn2p2o?at_medium=RSS&amp;at_campaign=rss",
+      "category": "results",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f593/live/bb2743b0-a6da-11f1-a291-b542ee92de7c.jpg",
+      "description": "Harry Kane was the highest goalscorer in Europe last season, yet he plays like a midfielder. We ask him to break down his game."
+    },
+    {
+      "title": "Azeez to Andrés: seven smart-looking Premier League deadline day deals",
+      "source": "The Guardian",
+      "date": "2026-09-03",
+      "url": "https://www.theguardian.com/football/2026/sep/03/deadline-day-deals-premier-league-transfers",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>An 18-year-old who has played at two major international tournaments and the division’s top clearance maker from last season also feature</p><p>A tricky, exciting, quick and versatile midfielder, Azeez has proven himself in the Championship with Millwall over the past two seasons and now deserves"
+    },
+    {
+      "title": "Transfer window verdict: how every Premier League club fared",
+      "source": "The Guardian",
+      "date": "2026-09-02",
+      "url": "https://www.theguardian.com/football/2026/sep/02/premier-league-transfer-window-club-analysis-summer-2026",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>The British transfer record was equalled and one club signed no fewer than 18 players in another hectic summer</p><p>Bringing in Christos Tzolis, Bruno Guimarães and Ezri Konsa was a strong start to the window but could Arsenal’s failure to sign a marquee attacker cost them in the long run? They "
+    },
+    {
+      "title": "How to become a football referee",
+      "source": "BBC Sport",
+      "date": "2026-09-01",
+      "url": "https://www.bbc.co.uk/bitesize/articles/z84w9ty?at_medium=RSS&amp;at_campaign=rss",
+      "category": "general",
+      "thumbnail": "https://ichef.bbci.co.uk/images/ic/480xn/p0p7bkxk.png",
+      "description": "Fifa and NIFL Premiership referee, Louise Thompson, explains her career path. Find out more about referees' salary, skills and training."
+    },
+    {
+      "title": "Men’s transfer window summer 2026: all deals from Europe’s top five leagues",
+      "source": "The Guardian",
+      "date": "2026-09-01",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>All the latest Premier League, La Liga, Bundesliga, Ligue 1 and Serie A deals and a club-by-club guide</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2026/jun/08/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues\">Women’s transfer window interacti"
+    },
+    {
+      "title": "The country that doesn't play football... yet",
+      "source": "BBC Sport",
+      "date": "2026-07-21",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5y03dermmeo?at_medium=RSS&amp;at_campaign=rss",
+      "category": "general",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9599/live/2a716010-84e0-11f1-8a1f-271692b35cb6.jpg",
+      "description": "Nauru is the only nation to have never played an official international football match and hardly anyone there plays the game. Is that about to change?"
+    },
+    {
+      "title": "Sign up for the Football Daily newsletter: our free football email",
+      "source": "The Guardian",
+      "date": "2022-11-14",
+      "url": "https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>Kick off your afternoon with the Guardian’s take on the world of football</p><p>Every weekday, we’ll deliver a roundup the football news and gossip in our own belligerent, sometimes intelligent and – very occasionally – funny way. Still not convinced? Find out what you’re missing <a href=\"https:/"
+    },
+    {
+      "title": "Sign up for the Moving the Goalposts newsletter: our free women’s football email",
+      "source": "The Guardian",
+      "date": "2022-03-22",
+      "url": "https://www.theguardian.com/football/2022/mar/22/sign-up-for-our-new-womens-football-newsletter-moving-the-goalposts",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>Get our roundup of women’s football for free twice a week, featuring the insights of experts such as Ada Hegerberg and Magdalena Eriksson</p><p>Join us as we delve deeper into the wonderful world of women’s football in our weekly newsletter. It is informative, entertaining, global, critical – whe"
+    },
+    {
+      "title": "Sign up for the Recap newsletter: our free sport highlights email",
+      "source": "The Guardian",
+      "date": "2017-05-15",
+      "url": "https://www.theguardian.com/sport/2017/may/15/the-recap-sign-up-for-the-best-of-the-guardians-sport-coverage",
+      "category": "transfers",
+      "thumbnail": "",
+      "description": "<p>The best of our sports journalism from the past seven days and a heads-up on the weekend’s action</p><p>Subscribe to get our editors’ pick of the Guardian’s award-winning sport coverage. We’ll email you the stand-out features and interviews, insightful analysis and highlights from the archive, pl"
+    },
+    {
+      "title": "Fifa said NI players needed British passport in 2006",
+      "source": "BBC Sport",
+      "date": "2026-12-30",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo?at_medium=RSS&amp;at_campaign=rss",
+      "category": "general",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97ce/live/5e56fdc0-0390-11f2-961e-b970dd85c568.jpg",
+      "description": "Fifa, world football's governing body, told the Irish Football Association that only players with a British passport could play for Northern Ireland in 2006."
+    },
+    {
+      "title": "Aston Villa v Liverpool: Premier League – live",
+      "source": "The Guardian",
+      "date": "2026-12-30",
+      "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
+      "category": "results",
+      "thumbnail": "",
+      "description": "<p>⚽️ Premier League updates from Villa Park | <a href=\"https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live\">Clockwatch</a><br>⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www."
+    },
+    {
+      "title": "Manchester United 2-0 Sunderland, Fulham 1-2 Arsenal, and more: Premier League – live",
+      "source": "The Guardian",
+      "date": "2026-12-30",
+      "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "category": "results",
+      "thumbnail": "",
+      "description": "<p>⚽️ Premier League match updates | <a href=\"https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates\">Aston Villa v Liverpool</a><br>⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scores</a> | <a href=\"https://www.theguardian.com/"
     },
     {
       "title": "A huge year of women's sport awaits in 2027! The key storylines to follow",
@@ -525,33 +1110,6 @@
       "description": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season."
     },
     {
-      "title": "The Welshman trying to improve world's second-worst team",
-      "source": "BBC Sport",
-      "date": "2026-12-29",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&amp;at_campaign=rss",
-      "category": "squad",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c45/live/e30bee70-e8e9-11f1-8808-1d4222955d7e.jpg",
-      "description": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla."
-    },
-    {
-      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
-      "source": "BBC Sport",
-      "date": "2026-12-29",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&amp;at_campaign=rss",
-      "category": "transfers",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7565/live/354d9440-02cb-11f2-abcf-c1c05d62fe1b.jpg",
-      "description": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows."
-    },
-    {
-      "title": "David Squires on … football’s memorable moments and notable people from 2026",
-      "source": "The Guardian",
-      "date": "2026-12-29",
-      "url": "https://www.theguardian.com/football/picture/2026/dec/29/david-squires-on-footballs-memorable-moments-and-notable-people-from-2026",
-      "category": "general",
-      "thumbnail": "",
-      "description": "<p>Our cartoonist wraps up another year with a unique recap of the game’s key players and big stories</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires\"><strong>Buy a copy of a cartoon in our Print Shop</strong></a></p></li><li><p><a href=\"https://guardianbookshop.com/ch"
-    },
-    {
       "title": "Manchester City drop Donnarumma then two points at improved Everton",
       "source": "The Guardian",
       "date": "2026-12-29",
@@ -586,15 +1144,6 @@
       "category": "results",
       "thumbnail": "",
       "description": "<ul><li><p>Clarets win at home in 2026 at final time of asking</p></li><li><p>Preston still bottom despite thrashing West Brom 6-0</p></li></ul><p>Max Alleyne ended <strong>Burnley</strong>’s 437-day wait for a home league victory as they overcame the sending-off of their captain, Josh Cullen, to be"
-    },
-    {
-      "title": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
-      "source": "The Guardian",
-      "date": "2026-12-29",
-      "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
-      "category": "venues",
-      "thumbnail": "",
-      "description": "<p>The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden</p><p>The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debu"
     },
     {
       "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
@@ -741,60 +1290,6 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMipgJBVV95cUxPbDlxWXE5WUMySGZPTm1OWl9nRGhNeEk5dUVZZElQSUo3b003UkRpbjM1dTI4QXpjcEJnR0RsV0VNay1uRDJMQXUxcldmTHNSWVFjTVZ3bkRoYXhqVDJTMU15bmV3ZWxscHNEaUVtc25lTmR5UHFrMGtUU0RsV05jYWVQeXVkSmY0a2hYcTN6cVBBZ3IweE83cWo2YndfMm5DdW5kajY1c3RUTnVNYlBGOGtrcnlQQ2hTR0"
     },
     {
-      "title": "'Player farming' and loyalty bonuses - inside football's loan market",
-      "source": "BBC Sport",
-      "date": "2026-12-28",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&amp;at_campaign=rss",
-      "category": "general",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfd7/live/6011ae90-ff89-11f1-9fa0-6d7365de9e4a.jpg",
-      "description": "Loans have become big business for clubs in the Premier League."
-    },
-    {
-      "title": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
-      "source": "The Guardian",
-      "date": "2026-12-28",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>All the latest Premier League, La Liga, Bundesliga, Ligue 1 and Serie A deals and a club-by-club guide</p> <a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues\">Continue reading...</a>"
-    },
-    {
-      "title": "Women’s transfer window January 2027: all deals from world’s top six leagues",
-      "source": "The Guardian",
-      "date": "2026-12-28",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>Every deal in the NWSL, WSL, Liga F, Frauen-Bundesliga, Première Ligue and Serie A Femminile as well as a club-by-club guide</p> <a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues\">Continue reading...<"
-    },
-    {
-      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
-      "source": "The Guardian",
-      "date": "2026-12-28",
-      "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
-      "category": "results",
-      "thumbnail": "",
-      "description": "<p>In 2013 a tiny newspaper advert set the then-unemployed coach on the path that culminated in glory at the 2026 World Cup</p><p>On a cold, bright morning at the end of the best year of their lives, Luis de la Fuente strolls across the grass, past the six kilos of gold brought back from America and"
-    },
-    {
-      "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
-      "source": "The Guardian",
-      "date": "2026-12-28",
-      "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
-      "category": "venues",
-      "thumbnail": "",
-      "description": "<p>I treasure the memories and mementos (even the dead grass), and I have to believe a cadre of new soccer fans was created, but their impact on the game in this country is hard to see just yet</p><p>I know, logically, that the 2026 World Cup happened. Memories remain – of watching England v Mexico "
-    },
-    {
-      "title": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
-      "source": "The Guardian",
-      "date": "2026-12-28",
-      "url": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>Compelling storylines seem in short supply at the moment as the top flight lives in the shadow of the Manchester City case</p><ul><li><p><a href=\"https://ablink.editorial.theguardian.com/ss/c/u001.HesXJ57d0x1owJZ-aZPL3dMFWr92HeUFQk2v_wBSJ_UtgE-pwHb4UgXNOWZZo0YVxxwURJTh4pagIEz-e5iiLLvWgGrJSjzS9eI4"
-    },
-    {
       "title": "The 13 rules of being a good football captain: stay calm, keep learning and never skip karaoke",
       "source": "The Guardian",
       "date": "2026-12-28",
@@ -802,15 +1297,6 @@
       "category": "squad",
       "thumbnail": "",
       "description": "<p>Barry Smith captained Dundee with distinction for over a decade and channelled those skills into management at the club. This is his guide to leadership</p><p>By <a href=\"https://nutmegmagazine.co.uk/\">Nutmeg magazine</a></p><p>Barry Smith (c). Those brackets appeared beside Smith’s name on every"
-    },
-    {
-      "title": "Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo",
-      "source": "The Guardian",
-      "date": "2026-12-28",
-      "url": "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo",
-      "category": "general",
-      "thumbnail": "",
-      "description": "<p>Volleys that would make Paul Scholes weep, acrobatic bicycle kicks and the worst (or greatest?) own goals – here are the best from 2026</p><p>From World Cup wondergoals and Old Firm overhead kicks to Sunday league screamers, enjoy our selection of the year’s most extraordinary goals.</p> <a href="
     },
     {
       "title": "2026 was a landmark year for American soccer, but also one of missed opportunity - The Athletic",
@@ -912,42 +1398,6 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXlfUjg0N3hRa2RkNXN5Smh2MXpTN2Q4LXZsOW1HVE1JeWdrM211dXZ3TG1jRkQ5aU5kS1E4dkllQnl5LVp6ZER2Vk9ncXI0T2NlNjEwcWFCUWJGMFBQMzRxMFFaWTUwUWF1enFGX1ZNWEZMRzFOQUZvNnZPV0RLMzl0RGxHYlhDVXd1TUpNd2pDWXQyN0lkMG9fUXg?oc=5\" target=\"_blank\">ESPN FC Women's "
     },
     {
-      "title": "The 100 best male footballers in the world 2026",
-      "source": "The Guardian",
-      "date": "2026-12-24",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-      "category": "results",
-      "thumbnail": "",
-      "description": "<p>Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025\">2025 edition</a> | <a href=\"https://www.thegua"
-    },
-    {
-      "title": "Harry Kane and the gamble that paid off to make him the best in the world",
-      "source": "The Guardian",
-      "date": "2026-12-24",
-      "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
-      "category": "results",
-      "thumbnail": "",
-      "description": "<p>Bayern Munich forward tops the Guardian’s list of the best male footballers in the world 2026 after another year of astonishing numbers and classy link-up play</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026\">Kane "
-    },
-    {
-      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
-      "source": "The Guardian",
-      "date": "2026-12-24",
-      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
-      "category": "venues",
-      "thumbnail": "",
-      "description": "<p>Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’</p><p>The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were fo"
-    },
-    {
-      "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
-      "source": "The Guardian",
-      "date": "2026-12-23",
-      "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
-      "category": "squad",
-      "thumbnail": "",
-      "description": "<ul><li><p>Club was latest successor to Pelé’s NASL home</p></li><li><p>Seven clubs in USL have ceased operations this offseason</p></li></ul><p>For the third time in a half-century, a club carrying the name of the New York Cosmos is dead – for now, at least. This incarnation, led by owner and forme"
-    },
-    {
       "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
       "source": "The Guardian",
       "date": "2026-12-23",
@@ -957,15 +1407,6 @@
       "description": "<ul><li><p>34-year-old former winger attacked cousin in argument</p></li><li><p>Helped to smuggle 1,363kg of cocaine from Brazil</p></li></ul><p>The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and "
     },
     {
-      "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
-      "source": "The Guardian",
-      "date": "2026-12-23",
-      "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>After missing out on Khadija Shaw Chelsea go back to their Australia forward six months after she left for Gotham FC</p><p>Sam Kerr has spent her career bamboozling defenders so they never knew where she would end up next. Now we all know how they feel. The Chelsea legend’s summer 2026 farewell a"
-    },
-    {
       "title": "After review: a clear and obvious history of football’s first decade with VAR",
       "source": "The Guardian",
       "date": "2026-12-23",
@@ -973,24 +1414,6 @@
       "category": "results",
       "thumbnail": "",
       "description": "<p>From Dutch pre-season trials and ‘good process’ to Gyökeres’s arms, we assess video assistant refereeing’s first 10 years</p><p><a href=\"https://www.theguardian.com/football/2026/dec/17/ten-years-var-football-decisions-video-technology\">Ten years of VAR: which decisions angered or delighted you?<"
-    },
-    {
-      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-      "source": "BBC Sport",
-      "date": "2026-12-22",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&amp;at_campaign=rss",
-      "category": "results",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg",
-      "description": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?"
-    },
-    {
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "source": "BBC Sport",
-      "date": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss",
-      "category": "general",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
-      "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final."
     },
     {
       "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
@@ -1011,15 +1434,6 @@
       "description": "<p>Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide</p><p>A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2"
     },
     {
-      "title": "Miles better? The running data that could help Premier League teams go the distance",
-      "source": "The Guardian",
-      "date": "2026-12-22",
-      "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
-      "category": "results",
-      "thumbnail": "",
-      "description": "<p>Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents</p><p>There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a po"
-    },
-    {
       "title": "David Squires on … Santa Haaland bringing joy to the football world",
       "source": "The Guardian",
       "date": "2026-12-22",
@@ -1029,24 +1443,6 @@
       "description": "<p>Our cartoonist on some strange requests from visitors to the undercover Manchester City striker’s grotto</p><ul><li><p><a href=\"https://guardianprintshop.com/collections/david-squires/products/products-2026-12-22-12-46-27-david-squires-on-santa-haaland-bringing-joy-to-the-football-world\"><strong>"
     },
     {
-      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
-      "source": "The Guardian",
-      "date": "2026-12-22",
-      "url": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league",
-      "category": "injuries",
-      "thumbnail": "",
-      "description": "<p>As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game</p><p>After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhaust"
-    },
-    {
-      "title": "Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly –  podcast",
-      "source": "The Guardian",
-      "date": "2026-12-22",
-      "url": "https://www.theguardian.com/football/audio/2026/dec/22/brilliant-barca-lazio-lead-bayern-fourth-football-weekly-podcast",
-      "category": "results",
-      "thumbnail": "",
-      "description": "<p><a href=\"https://bsky.app/profile/maxrushden.bsky.social\">Max Rushden</a> is joined by <a href=\"https://bsky.app/profile/nickybandini.bsky.social\">Nicky Bandini</a>, Mark Langdon, <a href=\"https://bsky.app/profile/paul-c-watson.bsky.social\">Paul Watson</a> and <a href=\"https://bsky.app/profile/si"
-    },
-    {
       "title": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop",
       "source": "The Guardian",
       "date": "2026-12-21",
@@ -1054,33 +1450,6 @@
       "category": "squad",
       "thumbnail": "",
       "description": "<p>Only four clubs in United’s dire position have escaped relegation – and this is how they did it</p><p>Manchester United fans, do you want the good news or the bad news? Well, the latter is that only four teams loitering <a href=\"https://www.theguardian.com/sport/2026/dec/21/manchester-united-bott"
-    },
-    {
-      "title": "Manchester United and the reality of being bottom at Christmas",
-      "source": "The Guardian",
-      "date": "2026-12-21",
-      "url": "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>History tells us United’s position isn’t a guarantee of doom, but their final Premier League matches before the new year now feel even more important</p><ul><li><p><a href=\"https://ablink.editorial.theguardian.com/ss/c/u001.HesXJ57d0x1owJZ-aZPL3dMFWr92HeUFQk2v_wBSJ_UtgE-pwHb4UgXNOWZZo0YVxxwURJTh4"
-    },
-    {
-      "title": "Premier League: 10 talking points from the weekend’s action",
-      "source": "The Guardian",
-      "date": "2026-12-21",
-      "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
-      "category": "venues",
-      "thumbnail": "",
-      "description": "<p>Manchester United make life difficult for Arsenal, Gianluigi Donnarumma has a mare and Brighton eye title tilt</p><ul><li><p><a href=\"https://www.theguardian.com/football/premierleague/table\">Latest table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2"
-    },
-    {
-      "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
-      "source": "The Guardian",
-      "date": "2026-12-21",
-      "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>England forward scored her first WSL goal for Manchester City while London City goalkeeper was decisive again</p><p>“Mentality monsters” was the nickname given to Emma Hayes’s all-conquering Chelsea team over the many years she was in the Women’s Super League. Some of that aura started to dissipa"
     },
     {
       "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
@@ -1119,15 +1488,6 @@
       "description": "<p>Honor Oak park has a new but old problem: the deceased are running out of space but the living need somewhere to play</p><p>“The great thing about the dead, they make space for you.” John Updike was good on life and death in the Rabbit books, a family saga filtered through the private thoughts of"
     },
     {
-      "title": "The Football Daily Christmas Awards 2026",
-      "source": "The Guardian",
-      "date": "2026-12-17",
-      "url": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p><a href=\"https://www.theguardian.com/info/2016/jan/05/the-fiver-email-sign-up\"><strong>Give the one you love something special: a free Football Daily subscription. The gift that never starts giving</strong></a></p><p><strong>Welcome to the fifth Football Daily Christmas Awards.</strong> This is t"
-    },
-    {
       "title": "These Tar Heels are working the World Cup",
       "source": " url=\"https://www.unc.edu\">The University of North Carolina at Chapel Hill",
       "date": "2026-12-17",
@@ -1135,15 +1495,6 @@
       "category": "general",
       "thumbnail": "",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOWE55UkZQeGxFWDF6N3lFSHpramdvMEpmLUpsYnU1SFE1amV6MjZxWks2YjBRVzJlU1k5TGU0cm5aWVJRUjAtYlljc2g2aDVOQkE1UGpQRGdtWWZqWmRaMS1NV0dwOU1TVDQ2SUpKbEgxWjRsOUxHYmltc2ZUMmp6OXliQVRpUQ?oc=5\" target=\"_blank\">These Tar Heels are working the World Cup</a>"
-    },
-    {
-      "title": "For goals scored, what was the most Scrooge-like run of festive fixtures? | The Christmas Knowledge",
-      "source": "The Guardian",
-      "date": "2026-12-16",
-      "url": "https://www.theguardian.com/football/2026/dec/16/goals-scored-most-scrooge-like-run-of-festive-fixtures-christmas-knowledge",
-      "category": "results",
-      "thumbnail": "",
-      "description": "<p>Plus: which team has the most festive squad (names) and is Queen of the South the only football team mentioned in the Bible?</p><ul><li><p><a href=\"mailto:knowledge@theguardian.com\"><strong>Mail us</strong></a><strong> with all of your questions and answers</strong></p></li></ul><p><strong>“We al"
     },
     {
       "title": "How TVNZ streamed the FIFA World Cup 2026™ at national scale on AWS",
@@ -1162,24 +1513,6 @@
       "category": "venues",
       "thumbnail": "",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNejlneUUtV0tlMzNhSXk2SU1YSHRlSkhYSG9WWHlNUlZsZGs2NEQ2RldWZ0sxdHhiZjJ2VEhEb0JXSmYzMUhQTzFqQ1FBMkdmT1dqcVpFVl9IYTFXVEwtMF9xZlpnMk9yYTJmSEliQzNuYm8xUG5hMl9fRzJQbjZHZHVDd1lkR0p2ZjQzNnNlSVFUUnkyeDFTbnNWS0ZkZmdQZWFiSA?oc=5\" target=\"_blank\">How t"
-    },
-    {
-      "title": "The 100 best female footballers in the world 2026",
-      "source": "The Guardian",
-      "date": "2026-12-11",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>Alexia Putellas has been voted the Guardian’s best female footballer of the year, closely followed by Khadija Shaw and Ewa Pajor</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2025/dec/01/the-100-best-female-footballers-in-the-world-2025\">2025 list</a> | <a href=\"https"
-    },
-    {
-      "title": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
-      "source": "The Guardian",
-      "date": "2026-12-11",
-      "url": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
-      "category": "results",
-      "thumbnail": "",
-      "description": "<p>The London City Lionesses midfielder on a momentous year, capped by being voted the best female footballer in the world by the Guardian for a third time</p><p>Alexia Putellas has been voted <a href=\"https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in"
     },
     {
       "title": "Netflix Lands FIFA Men’s World Cup Streaming Rights for 2030 and 2034 for Almost $4 Billion",
@@ -1254,15 +1587,6 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNTjZuSDlpZENWQW44bnV2R1l4eEFGTDJKaGhNM3k3THRNOHBoTVRYUG5Mbm5BWE1sQjRybTRBZllrZllCNUtTMGxDRFpXclFtZTRBaDFKUGo4d1JlSFdmYjFtNHVweDVtWnZSRVdSdk9oOXpJVWVBaTJPMmtISng5a3laalhYWkJ6Y0RCUmN2RGNkTmVCYW54dWhLWDA?oc=5\" target=\"_blank\">Concacaf announc"
     },
     {
-      "title": "When is the Women's World Cup draw and how does it work?",
-      "source": "BBC Sport",
-      "date": "2026-12-08",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go?at_medium=RSS&amp;at_campaign=rss",
-      "category": "results",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e2/live/cb0f1230-f17b-11f1-99a1-253766e7ad8b.jpg",
-      "description": "Our Ask Me Anything team tell you all you need to know ahead of the Women's World Cup draw."
-    },
-    {
       "title": "World Cup debut just the start for ambitious Uzbekistan, says Umarov",
       "source": " url=\"https://www.reuters.com\">Reuters",
       "date": "2026-12-08",
@@ -1306,15 +1630,6 @@
       "category": "injuries",
       "thumbnail": "",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaVlUSGlXbWJmVjg4Y2NNV3R1SEwzd2h4cTNpOFJtSEROQUtZTzNEZHd6bjc5OVdja3ExRDV5bXd1cnRseTk5SW1JRVdKSVI5ckZPbzlQc3ZrdXRtTUc2VHZYZTlVSFU2dGF1dC1ublRpRUxIQi1tRGNleEwtNzZaQWJJa0k1bFU2OHY0?oc=5\" target=\"_blank\">Declan Rice “dead leg” injury update</a"
-    },
-    {
-      "title": "How a football team rebuilt after 19 players died in plane crash",
-      "source": "BBC Sport",
-      "date": "2026-11-28",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&amp;at_campaign=rss",
-      "category": "squad",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5321/live/168241f0-e98a-11f1-9d1c-4dcc8fcde666.jpg",
-      "description": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives."
     },
     {
       "title": "Football: FIFA World Cup U17 - How to watch Australia's next generation in the knockout stage",
@@ -1515,24 +1830,6 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOOEdTRDdkVnBqMjdtRnRLY0JRbWxZUTFZenF4STJjVmhHMFp4Slo1X2ZwZnJLek5EVGRjekZseHVaOE1ROUVEVlFtbkkxNFFpQXlEcnBUb2pfT1JmVzVJRGZYaVZ0Qzlxd0dzWWpaNWtScHp5U0xvYjJvUndYQ052UHRHQQ?oc=5\" target=\"_blank\">FIFA World Cup 2030: Netflix Scores Exclusive Rig"
     },
     {
-      "title": "Next Generation 2026: 60 of the best young talents in world football",
-      "source": "The Guardian",
-      "date": "2026-10-06",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/oct/06/next-generation-2026-60-of-the-best-young-talents-in-world-football",
-      "category": "general",
-      "thumbnail": "",
-      "description": "<p>From ‘the new Toni Kroos’ to the US’ next big hope, Cavan Sullivan, we select some of the most talented players born in 2009. Check the progress of our classes of <a href=\"https://www.theguardian.com/football/ng-interactive/2025/oct/14/next-generation-2025-60-of-the-best-young-talents-in-world-fo"
-    },
-    {
-      "title": "Next Generation 2026: 20 of the best talents at Premier League clubs",
-      "source": "The Guardian",
-      "date": "2026-10-05",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/oct/05/next-generation-2026-20-of-the-best-talents-at-premier-league-clubs",
-      "category": "general",
-      "thumbnail": "",
-      "description": "<p>We pick the best youngsters at each club born between 1 September 2009 and 31 August 2010, an age band known as first-year scholars. Check the progress of our classes of <a href=\"https://www.theguardian.com/football/ng-interactive/2025/oct/13/next-generation-2025-20-of-the-best-talents-at-premier"
-    },
-    {
       "title": "EXCLUSIVE: Saudi Arabia quietly shelving NEOM Stadium, one of 2034 World Cup venues",
       "source": " url=\"https://www.reuters.com\">Reuters",
       "date": "2026-10-04",
@@ -1540,15 +1837,6 @@
       "category": "venues",
       "thumbnail": "",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ2pRTER4OGtQS01WaGYxMkVLOWVnRVNlTGFKb1ZuQjVFT296TUhVSkNsSV9BTXItRVhlQUNUZG56OC1KS3B5WUVIWVIzZG1EUEUwbkt3Tm80NEc4dVloT0RLMkVZZlQ0WlFTRGVGeW1Va2NxdThBY1hSeHM2Wkg0S0hNcjFaa0ZBVm9QMVhodGxSRHVGVjduVmliTlhQQ3VLY2xWVnNLVnlZVzlKS0J2YXVRRWZIa3hIUW"
-    },
-    {
-      "title": "The Unpromotables: Germany's league champions who can't go up",
-      "source": "BBC Sport",
-      "date": "2026-10-02",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmj4jr2vgx0ko?at_medium=RSS&amp;at_campaign=rss",
-      "category": "general",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d16/live/5df4b650-bcbf-11f1-810a-9579202680fa.jpg",
-      "description": "German football is grappling with a sum that doesn't add up - four promotion spots for five league champions."
     },
     {
       "title": "FIFA World Cup report highlights increased tactical strategies but no 'winning formula'",
@@ -1560,24 +1848,6 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa0QtcW5VVmc5UTN2ZVlXa09EMGROV2xDWnRxVTU3QUlHS1RUbExDeWN6MmZsYS1nUC1Lci1SX1BHVlc1MzVINnQ2Rmc1NmEtTHoyb3Z4S0N2Z2pobVM4Q1RKWFhkY1d4WnNZY2lEMm10MHFtMElGcFl5UFloODRDWVRwejhsczQ3WThiNXFkR0VZLTVTbW9nNjFPMk8yU1RCWUpSZEZJYzR2dno3eXBHLUtyTnYxdGoyY0"
     },
     {
-      "title": "The part-timers who won three Wembley finals in a row",
-      "source": "BBC Sport",
-      "date": "2026-09-30",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6y4z21xelk4o?at_medium=RSS&amp;at_campaign=rss",
-      "category": "general",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d58b/live/3b41aaf0-bb16-11f1-bc1f-3f186ca4140c.jpg",
-      "description": "You probably knew Pep Guardiola's Manchester City won four League Cups on the bounce between 2018 and 2021 – but another side did the silverware hat-trick first."
-    },
-    {
-      "title": "Next Generation 2021: why slow and steady sometimes wins the race",
-      "source": "The Guardian",
-      "date": "2026-09-30",
-      "url": "https://www.theguardian.com/football/2026/sep/30/next-generation-2021-why-slow-and-steady-sometimes-wins-the-race",
-      "category": "results",
-      "thumbnail": "",
-      "description": "<p>Our NextGen picks from five years ago show that breaking through early does not guarantee longevity or future success</p><ul><li><p>Read the full updates on our class of 2021 <a href=\"https://www.theguardian.com/football/ng-interactive/2021/oct/07/next-generation-2021-60-of-the-best-young-talents"
-    },
-    {
       "title": "What happened to Kylian Mbappe? Latest injury update on Real Madrid star",
       "source": " url=\"https://sports.yahoo.com\">Yahoo Sports",
       "date": "2026-09-25",
@@ -1585,15 +1855,6 @@
       "category": "injuries",
       "thumbnail": "",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWtlX01neHo4NkJMQ0tiaF9CdTVaVXl2aW5mNVVrYVp5Vk9lcGtLaC1GeURBZGlkem9IRlI4MGhjYlZUWEE3OUtobmd4WG1fcEVLcmJEYzF6RWZtVFJlbGRDbVhQVHdxQmowbTJqakJycGxnSjdmLXM2dVZUdi00LTJUcFU5bHA4bXFlVUNR?oc=5\" target=\"_blank\">What happened to Kylian Mbappe? Lat"
-    },
-    {
-      "title": "Women’s transfer window summer 2026: all deals from world’s top six leagues",
-      "source": "The Guardian",
-      "date": "2026-09-22",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>Every deal in the NWSL, WSL, Liga F, Frauen-Bundesliga, Première Ligue and Serie A Femminile as well as a club-by-club guide</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2026/jun/08/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues\">Men’s trans"
     },
     {
       "title": "Visit Seattle Reveals Economic Impact for FIFA World Cup 2026",
@@ -1641,24 +1902,6 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPTm96UDJJUE55VGYtUmJ0OVBZUjN0cURoWXRuUWF5TWVpdm94Q19VelVGQ1NCMHQxaDBiUVhRZnp0QlF3dzNLWXpHWXNRQTREU1pwa1hUb09mTl80YmtYMmt3Wk9iVk1NQlpQX3JDSDBHZFp0R25obkdWY202cFZ0OTJVZ3o1X0xGelJHaWxDT3VLVlNFeS1GTzR4dWlJUFU0aG5rSjJRRGVWNkF2Qk5aSA?oc=5\" targe"
     },
     {
-      "title": "73 goals from dropping deep - we ask Kane to break down how he did it",
-      "source": "BBC Sport",
-      "date": "2026-09-04",
-      "url": "https://www.bbc.co.uk/sport/articles/cx2z7rjn2p2o?at_medium=RSS&amp;at_campaign=rss",
-      "category": "results",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f593/live/bb2743b0-a6da-11f1-a291-b542ee92de7c.jpg",
-      "description": "Harry Kane was the highest goalscorer in Europe last season, yet he plays like a midfielder. We ask him to break down his game."
-    },
-    {
-      "title": "Azeez to Andrés: seven smart-looking Premier League deadline day deals",
-      "source": "The Guardian",
-      "date": "2026-09-03",
-      "url": "https://www.theguardian.com/football/2026/sep/03/deadline-day-deals-premier-league-transfers",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>An 18-year-old who has played at two major international tournaments and the division’s top clearance maker from last season also feature</p><p>A tricky, exciting, quick and versatile midfielder, Azeez has proven himself in the Championship with Millwall over the past two seasons and now deserves"
-    },
-    {
       "title": "70 Current and Former WNBA Players to Participate in 2026 FIBA Women’s Basketball World Cup",
       "source": " url=\"https://www.wnba.com\">WNBA",
       "date": "2026-09-03",
@@ -1684,33 +1927,6 @@
       "category": "venues",
       "thumbnail": "",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBRZ1JFQVEwU1ZMZW5SYmlDR3dTN04wRDVvNDVzcDI3bklpWTVpOFUtelF4d3gwd2VEOWt0SEptNzJSSm9rbUpFU2J6bFJKUXhKaVB6X0Jlb0gwaFNYbVBaRXpxM3VZRWUxLXI4djBmZ0JKOW9ycDJ2bA?oc=5\" target=\"_blank\">Killington World Cup 2026: Tickets, Schedule & Results</a>  <font"
-    },
-    {
-      "title": "Transfer window verdict: how every Premier League club fared",
-      "source": "The Guardian",
-      "date": "2026-09-02",
-      "url": "https://www.theguardian.com/football/2026/sep/02/premier-league-transfer-window-club-analysis-summer-2026",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>The British transfer record was equalled and one club signed no fewer than 18 players in another hectic summer</p><p>Bringing in Christos Tzolis, Bruno Guimarães and Ezri Konsa was a strong start to the window but could Arsenal’s failure to sign a marquee attacker cost them in the long run? They "
-    },
-    {
-      "title": "How to become a football referee",
-      "source": "BBC Sport",
-      "date": "2026-09-01",
-      "url": "https://www.bbc.co.uk/bitesize/articles/z84w9ty?at_medium=RSS&amp;at_campaign=rss",
-      "category": "general",
-      "thumbnail": "https://ichef.bbci.co.uk/images/ic/480xn/p0p7bkxk.png",
-      "description": "Fifa and NIFL Premiership referee, Louise Thompson, explains her career path. Find out more about referees' salary, skills and training."
-    },
-    {
-      "title": "Men’s transfer window summer 2026: all deals from Europe’s top five leagues",
-      "source": "The Guardian",
-      "date": "2026-09-01",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>All the latest Premier League, La Liga, Bundesliga, Ligue 1 and Serie A deals and a club-by-club guide</p><ul><li><p><a href=\"https://www.theguardian.com/football/ng-interactive/2026/jun/08/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues\">Women’s transfer window interacti"
     },
     {
       "title": "How A'ja Wilson and Kelsey Plum injuries impact USA at World Cup",
@@ -1873,15 +2089,6 @@
       "category": "venues",
       "thumbnail": "",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQS1DVG5nWTJpMXVCZ2tYLUZVOWNmOXVHMjVxQ2Y3WnJHYlRZcmhacTc0UkNMOVhtbldMeHNSTzMyaGp0S2F6MHd6cVpBS2R2X3FHejZEYW9FNEswUGZ4ZW1LZ3hsWF9ObzI0YWlCbzNaSVV6WmdDeVhlT2RyaE9WeVZld2J4Q0VaZ2YyR0g5dnVVS2stdDQ0ZkYwazZ2c2huQXJ4RmM3MEMwcU0?oc=5\" target=\"_bla"
-    },
-    {
-      "title": "The country that doesn't play football... yet",
-      "source": "BBC Sport",
-      "date": "2026-07-21",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5y03dermmeo?at_medium=RSS&amp;at_campaign=rss",
-      "category": "general",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9599/live/2a716010-84e0-11f1-8a1f-271692b35cb6.jpg",
-      "description": "Nauru is the only nation to have never played an official international football match and hardly anyone there plays the game. Is that about to change?"
     },
     {
       "title": "The 2026 FIFA World Cup, From Above",
@@ -6303,33 +6510,6 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNcU40WXpuTHZBX2dxVkxPVC1QcW5NRXVMS0J3VWNBdmJZUVNPaWZ3c2w0eU82NWQyUF9MbFYxekYxM01WZUtSMVJ4NXpQbEpsNm1YTTBHbUVkYnRUNlJYY3NJbURqLVhrS3AxcFdvSU9oaTUxRWp1TTB1dHlZeXBMajh2OVFvdC1BUGI0ZWdR?oc=5\" target=\"_blank\">Project Teams Race to Finish 2026 W"
     },
     {
-      "title": "Sign up for the Football Daily newsletter: our free football email",
-      "source": "The Guardian",
-      "date": "2022-11-14",
-      "url": "https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>Kick off your afternoon with the Guardian’s take on the world of football</p><p>Every weekday, we’ll deliver a roundup the football news and gossip in our own belligerent, sometimes intelligent and – very occasionally – funny way. Still not convinced? Find out what you’re missing <a href=\"https:/"
-    },
-    {
-      "title": "Sign up for the Moving the Goalposts newsletter: our free women’s football email",
-      "source": "The Guardian",
-      "date": "2022-03-22",
-      "url": "https://www.theguardian.com/football/2022/mar/22/sign-up-for-our-new-womens-football-newsletter-moving-the-goalposts",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>Get our roundup of women’s football for free twice a week, featuring the insights of experts such as Ada Hegerberg and Magdalena Eriksson</p><p>Join us as we delve deeper into the wonderful world of women’s football in our weekly newsletter. It is informative, entertaining, global, critical – whe"
-    },
-    {
-      "title": "Sign up for the Recap newsletter: our free sport highlights email",
-      "source": "The Guardian",
-      "date": "2017-05-15",
-      "url": "https://www.theguardian.com/sport/2017/may/15/the-recap-sign-up-for-the-best-of-the-guardians-sport-coverage",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>The best of our sports journalism from the past seven days and a heads-up on the weekend’s action</p><p>Subscribe to get our editors’ pick of the Guardian’s award-winning sport coverage. We’ll email you the stand-out features and interviews, insightful analysis and highlights from the archive, pl"
-    },
-    {
       "title": "Highs, lows & controversy - Scottish sport 2026 in pictures",
       "source": "BBC Sport",
       "date": "2026-12-30",
@@ -7212,15 +7392,6 @@
       "description": "<ul><li><p>‘What was good enough is not good enough this year’</p></li><li><p>Gunners dropped points at struggling Palace on Sunday</p></li></ul><p>David Raya says <a href=\"https://www.theguardian.com/football/2026/may/19/arsenals-premier-league-title-winners-2025-26-player-by-player-ratings\">Arsena"
     },
     {
-      "title": "Socceroos lose their man as timing of Tony Popovic’s exit heralds uncertain times for FA | Joey Lynch",
-      "source": "The Guardian",
-      "date": "2026-12-28",
-      "url": "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>The coach’s expected return to clubland has left FA needing to be decisive in its pursuit of a homegrown replacement</p><p>Throughout his coaching career, Tony Popovic has always kept his cards close to his chest. What goes on inside camp is sacrosanct, with outsiders kept at arm’s length. So whe"
-    },
-    {
       "title": "A point for Palace as Arsenal plod on, Rashford’s rocket lifts United | Football Weekly – video",
       "source": "The Guardian",
       "date": "2026-12-28",
@@ -7723,15 +7894,6 @@
       "category": "transfers",
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/359b/live/42006d70-02e4-11f2-93fb-ad5532332e86.jpg",
       "description": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad."
-    },
-    {
-      "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-      "source": "The Guardian",
-      "date": "2026-12-27",
-      "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
-      "category": "results",
-      "thumbnail": "",
-      "description": "<p>Fernandes and Rashford among those to show they are up for relegation battle in win against Nottingham Forest</p><p>When the pitchside announcer declares Old Trafford as “the Theatre of Dreams” there are many raised eyebrows considering the football Manchester United supporters have been subjecte"
     },
     {
       "title": "Highs and Lows of 2026: FIFA Visitors, Bad Bunny, More",
@@ -8247,15 +8409,6 @@
       "description": "<ul><li><p>Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea</p></li><li><p>Birmingham win away; eight-goal thriller at Portsmouth</p></li></ul><p>Kim Hellberg admitted his <strong>Middlesbrough</strong> players “weren’t good enough” as the leaders fell to a 1-0 defeat to <strong>Sheffield Unite"
     },
     {
-      "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
-      "source": "The Guardian",
-      "date": "2026-12-26",
-      "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
-      "category": "general",
-      "thumbnail": "",
-      "description": "<p>A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea</p><p>There has been an increasingly persistent gripe that no side in the Premier League is playing especially well. Only Hull had won their previous two games going into the wee"
-    },
-    {
       "title": "AMNY Sports Year in Review: The top soccer moments of 2026",
       "source": " url=\"https://www.amny.com\">amNewYork",
       "date": "2026-12-26",
@@ -8263,33 +8416,6 @@
       "category": "general",
       "thumbnail": "",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE55cTdyVU0zallfSTlPVGNXaEVGNDFkYW5VZVJxSzZ6bjZCQ0t2ZkN4MjJYWnJBY1lvdmJKaVdzMURJZlBLVHV0eHMxQXEzVTdoazVPQWxWN0NjNzFDVXBCU1ZiSlJUdmpEV3pV?oc=5\" target=\"_blank\">AMNY Sports Year in Review: The top soccer moments of 2026</a>  <font color=\"#6f6f6"
-    },
-    {
-      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "source": "The Guardian",
-      "date": "2026-12-25",
-      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "category": "results",
-      "thumbnail": "",
-      "description": "<p>Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy</p><p>There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: <em>“C’est bleu, c’est blanc, ça mont et ça descend, c’est La"
-    },
-    {
-      "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
-      "source": "The Guardian",
-      "date": "2026-12-24",
-      "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
-      "category": "general",
-      "thumbnail": "",
-      "description": "<p>Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends</p><p>We’ve reached the time of year when individual awards are handed out. But not everyone <a href=\"https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-f"
-    },
-    {
-      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
-      "source": "The Guardian",
-      "date": "2026-12-24",
-      "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
-      "category": "venues",
-      "thumbnail": "",
-      "description": "<p>Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil</p><p>There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans"
     },
     {
       "title": "The lost art of nicknames, and why Brazilians are dropping them",
@@ -8769,15 +8895,6 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ0x2LWVHbnpGbzE0bUlod0JWenBBdkF1aVJzb21qbnRBd3ZMZHdSNmtpTXlxaEdoanFhNkJMZDdRNXF6UDRFUWlOR2tkYWU4cHF3NG53ZDhTVXdZNmJkTEh0YlVfLVZSaElXd2JrdGIzTHpQSEZFNUlTT19zNXFjaGRWQlRMNkFzd3pLLS1nOV9TdjFLVTg5QVlIc0NvNVRoODhuWFFCcmR0MmJSSzJZZUhn?oc=5\" tar"
     },
     {
-      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
-      "source": "The Guardian",
-      "date": "2026-12-25",
-      "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
-      "category": "transfers",
-      "thumbnail": "",
-      "description": "<p>Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off</p><p>On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” w"
-    },
-    {
       "title": "Fantasy football Week 14 injury report: Plan Bs and contingencies to help you win",
       "source": " url=\"https://www.nytimes.com\">The New York Times",
       "date": "2026-12-16",
@@ -9028,15 +9145,6 @@
       "category": "results",
       "thumbnail": "https://e2.365dm.com/26/12/1920x1080/skysports-gus-atkinson-england-test-cricket_7441592.jpg?20261226105725",
       "description": "Latest score from the second Test match between South Africa and England at SuperSport Park in Centurion. Watch live on Sky Sports Cricket."
-    },
-    {
-      "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
-      "source": "The Guardian",
-      "date": "2026-12-25",
-      "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
-      "category": "results",
-      "thumbnail": "",
-      "description": "<p> The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists</p><p><strong>Story so far </strong>Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consist"
     },
     {
       "title": "Review of 2026: World Cup heroes (and villains), Arsenal triumph, and a jaw-dropping judgment - The Athletic",
